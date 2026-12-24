@@ -1,0 +1,513 @@
+{
+ "summary": "The shop is already shown for local repair searches, but the pages say little about e-bikes, batteries or Spanish-language help. These three pages answer those needs.",
+ "decision": "Approve the three drafts, or tell us what to change.",
+ "keywords": [
+  {
+   "query": "bike repair maple harbor",
+   "topic": "Repairs",
+   "intent": "transactional",
+   "target_page": "/repairs/",
+   "class": "non-brand"
+  },
+  {
+   "query": "e-bike repair near me",
+   "topic": "E-bikes",
+   "intent": "transactional",
+   "target_page": "/repairs/",
+   "class": "non-brand"
+  },
+  {
+   "query": "e-bike battery not charging",
+   "topic": "E-bikes",
+   "intent": "informational",
+   "target_page": "/e-bike-battery-help/",
+   "class": "non-brand",
+   "claimed_new": true
+  },
+  {
+   "query": "bike tune up maple harbor",
+   "topic": "Repairs",
+   "intent": "transactional",
+   "target_page": "/repairs/",
+   "class": "non-brand"
+  },
+  {
+   "query": "cedar lane cycles",
+   "topic": "",
+   "intent": "navigational",
+   "target_page": "/",
+   "class": "brand"
+  },
+  {
+   "query": "reparación de bicicletas maple harbor",
+   "topic": "Spanish",
+   "intent": "transactional",
+   "target_page": "/es/reparacion/",
+   "class": "non-brand"
+  },
+  {
+   "query": "bike fitting for back pain",
+   "topic": "Bike fitting",
+   "intent": "commercial",
+   "target_page": "",
+   "class": "non-brand"
+  },
+  {
+   "query": "how often should i service my bike",
+   "topic": "Repairs",
+   "intent": "informational",
+   "target_page": "/repairs/",
+   "class": "non-brand"
+  },
+  {
+   "query": "wheel truing near me",
+   "topic": "Repairs",
+   "intent": "transactional",
+   "target_page": "/repairs/",
+   "class": "non-brand"
+  },
+  {
+   "query": "harbor bike co",
+   "topic": "",
+   "intent": "navigational",
+   "target_page": "",
+   "class": "competitor"
+  }
+ ],
+ "questions": [
+  {
+   "id": "Q1",
+   "question": "How often should I service my bike?",
+   "source_type": "Search Console",
+   "topic": "Repairs",
+   "evidence": "{{gsc-usa-now|how often should i service my bike|impressions}} impressions, average position {{gsc-usa-now|how often should i service my bike|position}}",
+   "answered": "No"
+  },
+  {
+   "id": "Q2",
+   "question": "Why won’t my e-bike battery charge?",
+   "source_type": "Search Console",
+   "topic": "E-bikes",
+   "evidence": "{{gsc-usa-now|e-bike battery not charging|impressions}} impressions",
+   "answered": "No"
+  },
+  {
+   "id": "Q3",
+   "question": "Do I need an appointment for a tune-up?",
+   "source_type": "Supplied by the business",
+   "topic": "Repairs",
+   "evidence": "Front desk note",
+   "answered": "Partly"
+  }
+ ],
+ "ai_tests": [
+  {
+   "id": "A1",
+   "platform": "Assistant A",
+   "prompt": "Who repairs e-bikes in Maple Harbor?",
+   "status": "tested",
+   "date": "2026-03-02",
+   "region": "USA",
+   "method": "Fictional sample record",
+   "brand_mentioned": true,
+   "brand_recommended": false,
+   "results": [
+    {
+     "url": "https://harborbike.example/ebikes",
+     "type": "citation",
+     "owner": "competitor"
+    },
+    {
+     "url": "https://www.cedarlanecycles.example/repairs/",
+     "type": "search_result",
+     "owner": "client"
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "platform": "Assistant A",
+   "prompt": "Why is my e-bike battery not charging?",
+   "status": "tested",
+   "date": "2026-03-02",
+   "region": "USA",
+   "method": "Fictional sample record",
+   "brand_mentioned": false,
+   "brand_recommended": false,
+   "results": [
+    {
+     "url": "https://batteryhelp.example/guide",
+     "type": "citation",
+     "owner": "other"
+    }
+   ]
+  },
+  {
+   "id": "A3",
+   "platform": "Assistant B",
+   "prompt": "Who repairs e-bikes in Maple Harbor?",
+   "status": "not_tested"
+  }
+ ],
+ "competitors": [
+  {
+   "name": "Harbor Bike Co (fictional)",
+   "url": "https://harborbike.example/ebikes",
+   "strength": "Lists the e-bike brands it services",
+   "weakness": "No battery advice and no Spanish"
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "claim": "The shop services e-bikes and holds spare chargers for testing.",
+   "status": "verified",
+   "source": "Shop owner, onboarding form",
+   "source_type": "client",
+   "checked": "2026-03-02",
+   "used_in": "O2"
+  },
+  {
+   "id": "F2",
+   "claim": "Most local riders own an e-bike.",
+   "status": "assumption"
+  }
+ ],
+ "known_issues": [
+  {
+   "id": "K1",
+   "issue": "Opening hours differ between the footer and contact page",
+   "where": "/contact/",
+   "status": "PENDING",
+   "urgency": "High",
+   "checked": "2026-03-02"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "No local page explains charging faults",
+   "evidence": "{{gsc-usa-now|e-bike battery not charging|impressions}} impressions and no page about it",
+   "original_value": "The bench steps the mechanics follow before they sell a battery",
+   "checked": "2026-03-02"
+  }
+ ],
+ "opportunities": [
+  {
+   "id": "O1",
+   "title": "Repair page that answers booking questions",
+   "page": "/repairs/",
+   "why": "“bike repair maple harbor” was shown {{gsc-usa-now|bike repair maple harbor|impressions}} times at an average position of {{gsc-usa-now|bike repair maple harbor|position}}.",
+   "evidence": [
+    {
+     "series": "gsc-usa-now",
+     "key": "bike repair maple harbor"
+    },
+    {
+     "series": "gsc-usa-now",
+     "key": "bike tune up maple harbor"
+    }
+   ],
+   "now": "A short list of services",
+   "change": "What a tune-up includes, how often to book and how drop-off works",
+   "benefit": "Riders who are ready to book can see what happens next",
+   "implementation": {
+    "status": "proposed"
+   }
+  },
+  {
+   "id": "O2",
+   "title": "E-bike charging help",
+   "page": "/e-bike-battery-help/",
+   "why": "People searched for charging faults {{gsc-usa-now|e-bike battery not charging|impressions}} times, and the site has no page on it.",
+   "evidence": [
+    {
+     "series": "gsc-usa-now",
+     "key": "e-bike battery not charging"
+    },
+    {
+     "series": "estimates-usa",
+     "key": "e-bike battery not charging"
+    }
+   ],
+   "now": "No page",
+   "change": "Safe checks at home, and when to bring the bike in",
+   "benefit": "Reaches riders before they choose a shop",
+   "implementation": {
+    "status": "proposed"
+   }
+  },
+  {
+   "id": "O3",
+   "title": "Repairs in Spanish",
+   "page": "/es/reparacion/",
+   "why": "A Spanish repair search was shown {{gsc-usa-now|reparación de bicicletas maple harbor|impressions}} times without a Spanish page.",
+   "evidence": [
+    {
+     "series": "gsc-usa-now",
+     "key": "reparación de bicicletas maple harbor"
+    }
+   ],
+   "now": "No Spanish page",
+   "change": "Services, drop-off and contact details in Spanish",
+   "benefit": "Spanish-speaking riders can book in their language",
+   "implementation": {
+    "status": "proposed"
+   }
+  }
+ ],
+ "content": [
+  {
+   "opportunity": "O1",
+   "status": "draft",
+   "language": "en",
+   "url": "/repairs/",
+   "page_exists": true,
+   "title": "Bike Repair in Maple Harbor | Cedar Lane Cycles",
+   "meta_description": "Tune-ups, brakes, gears and wheels in Maple Harbor. See what a tune-up covers and how drop-off works.",
+   "h1": "Bike repair in Maple Harbor",
+   "main_keyword": "bike repair maple harbor",
+   "supporting_keywords": [
+    "bike tune up maple harbor",
+    "wheel truing near me"
+   ],
+   "objective": "Help a rider decide what to book.",
+   "keep_replace_add": [
+    {
+     "section": "Service list",
+     "action": "keep",
+     "change": "No change"
+    },
+    {
+     "section": "Introduction",
+     "action": "replace",
+     "change": "Use the first paragraph below"
+    },
+    {
+     "section": "What a tune-up covers",
+     "action": "add",
+     "change": "Use the new table"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Bring your bike in, and a mechanic will check it with you before any work starts."
+    },
+    {
+     "type": "h2",
+     "text": "What does a tune-up cover?"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Part",
+      "What we do"
+     ],
+     "rows": [
+      [
+       "Brakes",
+       "Adjust and test"
+      ],
+      [
+       "Gears",
+       "Adjust the shifting"
+      ],
+      [
+       "Wheels",
+       "Check that they run straight"
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "How does drop-off work?"
+    },
+    {
+     "type": "steps",
+     "items": [
+      "Book a time or walk in.",
+      "Tell us what you’ve noticed.",
+      "We call you before any extra work."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "[Book a repair](/contact/)."
+    }
+   ],
+   "incoming_links": [
+    {
+     "page": "/",
+     "text": "Bike repairs",
+     "status": "exists"
+    },
+    {
+     "page": "/shop/",
+     "text": "bike repair in Maple Harbor",
+     "status": "missing"
+    }
+   ],
+   "review": [
+    {
+     "who": "shop owner",
+     "what": "Confirm the services, turnaround times and warranty wording."
+    }
+   ],
+   "acceptance": [
+    {
+     "check": "Head",
+     "passes_when": "New title and description, one H1"
+    },
+    {
+     "check": "Copy",
+     "passes_when": "Matches the approved text, with no notes or blanks"
+    }
+   ]
+  },
+  {
+   "opportunity": "O2",
+   "status": "draft",
+   "language": "en",
+   "url": "/e-bike-battery-help/",
+   "page_exists": false,
+   "title": "E-Bike Battery Not Charging? What to Check First",
+   "meta_description": "Safe checks to try at home when an e-bike won’t charge, and when to bring it to our Maple Harbor shop.",
+   "h1": "E-bike battery not charging? Start here",
+   "main_keyword": "e-bike battery not charging",
+   "supporting_keywords": [],
+   "objective": "Give safe first checks, then a clear next step.",
+   "keep_replace_add": [
+    {
+     "section": "Whole page",
+     "action": "add",
+     "change": "New page"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Check the outlet and the charger light first. If the battery is hot, swollen or damaged, don’t charge it."
+    },
+    {
+     "type": "h2",
+     "text": "What can I check at home?"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "The outlet works with another device.",
+      "The charger light comes on.",
+      "The charging port is clean and dry."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Still not charging? [Bring it in](/contact/), and we’ll test it with a spare charger."
+    }
+   ],
+   "incoming_links": [
+    {
+     "page": "/repairs/",
+     "text": "e-bike won’t charge",
+     "status": "missing"
+    }
+   ],
+   "review": [
+    {
+     "who": "shop owner",
+     "what": "Confirm the services, turnaround times and warranty wording."
+    }
+   ],
+   "acceptance": [
+    {
+     "check": "Head",
+     "passes_when": "New title and description, one H1"
+    },
+    {
+     "check": "Copy",
+     "passes_when": "Matches the approved text, with no notes or blanks"
+    }
+   ]
+  },
+  {
+   "opportunity": "O3",
+   "status": "draft",
+   "language": "es",
+   "url": "/es/reparacion/",
+   "page_exists": false,
+   "title": "Reparación de bicicletas en Maple Harbor",
+   "meta_description": "Reparamos bicicletas en Maple Harbor. Atención en español. Pide tu cita o trae tu bicicleta al taller.",
+   "h1": "Reparación de bicicletas en Maple Harbor",
+   "main_keyword": "reparación de bicicletas maple harbor",
+   "supporting_keywords": [],
+   "objective": "Let Spanish speakers book a repair.",
+   "keep_replace_add": [
+    {
+     "section": "Whole page",
+     "action": "add",
+     "change": "New page"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Trae tu bicicleta y un mecánico la revisará contigo antes de empezar."
+    },
+    {
+     "type": "h2",
+     "text": "¿Qué reparamos?"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Frenos y cambios",
+      "Ruedas",
+      "Bicicletas eléctricas"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "[Pide tu cita](/contact/)."
+    }
+   ],
+   "incoming_links": [],
+   "review": [
+    {
+     "who": "shop owner",
+     "what": "Confirm the services, turnaround times and warranty wording."
+    },
+    {
+     "who": "fluent Spanish reader",
+     "what": "Check the wording before it goes live."
+    }
+   ],
+   "acceptance": [
+    {
+     "check": "Head",
+     "passes_when": "New title and description, one H1"
+    },
+    {
+     "check": "Copy",
+     "passes_when": "Matches the approved text, with no notes or blanks"
+    }
+   ]
+  }
+ ],
+ "approvals": [
+  {
+   "what": "Approve the three drafts",
+   "who": "Shop owner"
+  },
+  {
+   "what": "Confirm who reviews the Spanish page",
+   "who": "Shop owner"
+  }
+ ],
+ "client_questions": [
+  "Which e-bike brands do you service?"
+ ],
+ "changes": [],
+ "limitations": [
+  "Search data covers 56 days. That allows one comparison of two 28-day periods."
+ ]
+}

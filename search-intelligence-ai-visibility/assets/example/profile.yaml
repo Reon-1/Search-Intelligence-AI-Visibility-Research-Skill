@@ -1,0 +1,27 @@
+# Fictional business for testing. Nothing here is real.
+business:
+  name: "Cedar Lane Cycles"
+  website: "https://www.cedarlanecycles.example"
+  industry: "Bicycle sales and repair"
+  model: "local_service"
+  website_maturity: "new"
+  brand_terms: ["cedar lane cycles"]
+  competitor_terms: ["harbor bike co"]
+  public_emails: []
+locations: {primary_market: "usa", offices: ["Maple Harbor"], service_areas: ["Maple Harbor"]}
+offerings: ["Bike repair", "E-bike service", "New bikes"]
+audience: ["Local commuters", "Families"]
+languages: ["en", "es"]
+conversion_goals: ["Repair booking", "Phone call"]
+pricing: {policy: "public", notes: "Prices may be shown only after the shop confirms them."}
+brand_voice: {tone: "Friendly and practical", use: [], avoid: ["revolutionary"]}
+regulatory: {regulated: false, rules: [], reviewers: [], required_disclosures: []}
+restrictions:
+  - rule: "Don't call the shop an official dealer"
+    forbid: ["official .{0,20}dealer"]
+    scope: all
+known_issues: [{issue: "Opening hours differ between the footer and contact page", status: pending, urgency: high}]
+previous_recommendations: []
+data_connections: {google_search_console: "import", bing_webmaster_tools: "no", ubersuggest: "import", composio: "no", browser: "no", ai_search_tools: []}
+spending: {additional_limit: 0}
+reports: {page_size: letter, font_path: ""}
