@@ -1,0 +1,27 @@
+{
+ "schema": 2,
+ "client": "Cedar Lane Cycles",
+ "created": "2026-12-24T11:08:03",
+ "runs": [
+  {
+   "id": "2026-12-24_full",
+   "mode": "full",
+   "started": "2026-12-24T11:08:03",
+   "based_on": null
+  }
+ ],
+ "releases": [
+  {
+   "folder": "2026-12-24_full",
+   "version": 1,
+   "released": "2026-12-24T11:08:07",
+   "files": {
+    "deliverables/2026-12-24_full/Cedar_Lane_Cycles_Content_and_Implementation.docx": "07669f5da3007e8805a61ec4367b2969d2f1bff22d06a22c317498edaa3d156d",
+    "deliverables/2026-12-24_full/Cedar_Lane_Cycles_Manager_Recommendations.pdf": "731caa1c4e3daf9a36cb559f919f08b16bfebb765d7035970facfbf7618c682a",
+    "deliverables/2026-12-24_full/Cedar_Lane_Cycles_Research_and_Tracking.xlsx": "9530cabd58e0795de0ea63d1e877750fb120c874e7d8e5483a8093f4ecedaae3",
+    "deliverables/2026-12-24_full/dataset_v1.json": "ab9519b5612fd3cba81c9f86769a9e8650a8448b4787a1d1e393f476e740edeb"
+   }
+  }
+ ],
+ "cache": {}
+}

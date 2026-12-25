@@ -1,0 +1,36 @@
+{
+ "note": "List prices in US dollars, read from the public pricing pages on the date below. Before a paid run they are compared with the prices in the person's own account, and the higher one is used. If they are older than max_age_days and the account doesn't confirm them, the request is skipped.",
+ "checked": "2026-12-24",
+ "max_age_days": 45,
+ "sources": {
+  "labs": "https://dataforseo.com/pricing/dataforseo-labs/dataforseo-google-api",
+  "serp": "https://dataforseo.com/pricing/google-serp/google-organic-serp-api",
+  "maps": "https://dataforseo.com/pricing/google-serp/google-maps-serp-api",
+  "local_finder": "https://dataforseo.com/pricing/google-serp/google-local-finder-serp-api",
+  "ai_mode": "https://dataforseo.com/pricing/google-serp/google-ai-mode-serp-api",
+  "google_ads": "https://dataforseo.com/pricing/keywords-data/google-ads",
+  "trends": "https://dataforseo.com/pricing/keywords-data/google-trends",
+  "backlinks": "https://dataforseo.com/pricing/backlinks/backlinks",
+  "listings": "https://dataforseo.com/pricing/business-data/business-listings-api",
+  "business_info": "https://dataforseo.com/pricing/business-data/business-data-api",
+  "llm_mentions": "https://dataforseo.com/pricing/ai-optimization/llm-mentions",
+  "ai_volume": "https://dataforseo.com/pricing/ai-optimization/ai-keyword-search-volume",
+  "on_page": "https://dataforseo.com/pricing/on-page/onpage-api"
+ },
+ "prices": {
+  "labs": {"task": "0.012", "row": "0.00012"},
+  "serp_live": {"task": "0.004", "row": "0.002", "source": "serp"},
+  "serp_standard": {"task": "0.0012", "row": "0.0006", "source": "serp"},
+  "maps": {"task": "0", "row": "0.002"},
+  "local_finder": {"task": "0", "row": "0.002"},
+  "ai_mode": {"task": "0.004", "row": "0"},
+  "google_ads": {"task": "0.09", "row": "0"},
+  "trends": {"task": "0.011", "row": "0"},
+  "backlinks": {"task": "0.024", "row": "0.000036"},
+  "listings": {"task": "0.012", "row": "0.00036"},
+  "business_info": {"task": "0.0054", "row": "0"},
+  "llm_mentions": {"task": "0.1", "row": "0.001"},
+  "ai_volume": {"task": "0.01", "row": "0.0001", "from": {"2027-01-13": {"task": "0.02", "row": "0.0002"}}},
+  "on_page": {"task": "0", "row": "0.00015"}
+ }
+}

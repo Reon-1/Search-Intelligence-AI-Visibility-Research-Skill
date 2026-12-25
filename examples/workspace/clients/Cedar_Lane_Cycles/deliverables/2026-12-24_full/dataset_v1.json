@@ -1,0 +1,2080 @@
+{
+ "meta": {
+  "client": "Cedar Lane Cycles",
+  "website": "https://www.cedarlanecycles.example",
+  "mode": "full",
+  "run_id": "2026-12-24_full",
+  "primary_series": "gsc-usa-now",
+  "previous_series": "gsc-usa-previous",
+  "summary": "The shop is already shown for local repair searches, but the pages say little about e-bikes, batteries or Spanish-language help. These three pages answer those needs.",
+  "created": "2026-12-24",
+  "decision": "Approve the three drafts, or tell us what to change.",
+  "site_pages": [
+   "/",
+   "/repairs/",
+   "/e-bike-battery-help/",
+   "/shop/",
+   "/about/"
+  ]
+ },
+ "series": {
+  "gsc-usa-now": {
+   "source": "gsc",
+   "kind": "measured",
+   "dimension": "query",
+   "country": "usa",
+   "start": "2026-02-01",
+   "end": "2026-02-28",
+   "file": "gsc_queries_now.csv",
+   "sha256": "2e78d99a0b0ec4e30cf1ad06fea4ba6195ce6cc14bc02199a3f29c276207ae8b",
+   "rows": [
+    {
+     "key": "bike repair maple harbor",
+     "clicks": 6,
+     "impressions": 184,
+     "position": 11.4
+    },
+    {
+     "key": "e-bike repair near me",
+     "clicks": 2,
+     "impressions": 142,
+     "position": 18.7
+    },
+    {
+     "key": "e-bike battery not charging",
+     "clicks": 1,
+     "impressions": 96,
+     "position": 22.3
+    },
+    {
+     "key": "bike tune up maple harbor",
+     "clicks": 5,
+     "impressions": 88,
+     "position": 9.6
+    },
+    {
+     "key": "cedar lane cycles",
+     "clicks": 31,
+     "impressions": 64,
+     "position": 1.2
+    },
+    {
+     "key": "reparación de bicicletas maple harbor",
+     "clicks": 1,
+     "impressions": 47,
+     "position": 14.8
+    },
+    {
+     "key": "bike fitting for back pain",
+     "clicks": 0,
+     "impressions": 39,
+     "position": 31.5
+    },
+    {
+     "key": "how often should i service my bike",
+     "clicks": 0,
+     "impressions": 33,
+     "position": 27.9
+    },
+    {
+     "key": "wheel truing near me",
+     "clicks": 1,
+     "impressions": 21,
+     "position": 16.2
+    },
+    {
+     "key": "harbor bike co",
+     "clicks": 0,
+     "impressions": 12,
+     "position": 24
+    },
+    {
+     "key": "bike shop open sunday",
+     "clicks": 0,
+     "impressions": 9,
+     "position": 19.4
+    }
+   ]
+  },
+  "gsc-usa-previous": {
+   "source": "gsc",
+   "kind": "measured",
+   "dimension": "query",
+   "country": "usa",
+   "start": "2026-01-04",
+   "end": "2026-01-31",
+   "file": "gsc_queries_previous.csv",
+   "sha256": "aa37ff3dde28875a0c8c77e771e20188bc1a95c86f74b91f5eda097b4f00ac42",
+   "rows": [
+    {
+     "key": "bike repair maple harbor",
+     "clicks": 4,
+     "impressions": 121,
+     "position": 13.2
+    },
+    {
+     "key": "bike tune up maple harbor",
+     "clicks": 4,
+     "impressions": 79,
+     "position": 10.1
+    },
+    {
+     "key": "cedar lane cycles",
+     "clicks": 26,
+     "impressions": 58,
+     "position": 1.3
+    },
+    {
+     "key": "e-bike repair near me",
+     "clicks": 0,
+     "impressions": 51,
+     "position": 29.6
+    },
+    {
+     "key": "how often should i service my bike",
+     "clicks": 0,
+     "impressions": 24,
+     "position": 30.8
+    },
+    {
+     "key": "wheel truing near me",
+     "clicks": 0,
+     "impressions": 18,
+     "position": 17.7
+    },
+    {
+     "key": "harbor bike co",
+     "clicks": 0,
+     "impressions": 10,
+     "position": 23.1
+    }
+   ]
+  },
+  "gsc-usa-dates": {
+   "source": "gsc",
+   "kind": "measured",
+   "dimension": "date",
+   "country": "usa",
+   "start": "2026-02-01",
+   "end": "2026-02-28",
+   "file": "gsc_dates_now.csv",
+   "sha256": "724eea7c87e2720e822b0b2ae4e8c3f8256326b96dd1363d3dd242554a8a3a75",
+   "rows": [
+    {
+     "key": "2026-02-01",
+     "clicks": 2,
+     "impressions": 23,
+     "position": 14.9
+    },
+    {
+     "key": "2026-02-02",
+     "clicks": 2,
+     "impressions": 21,
+     "position": 16.9
+    },
+    {
+     "key": "2026-02-03",
+     "clicks": 2,
+     "impressions": 29,
+     "position": 17.2
+    },
+    {
+     "key": "2026-02-04",
+     "clicks": 2,
+     "impressions": 20,
+     "position": 15.9
+    },
+    {
+     "key": "2026-02-05",
+     "clicks": 2,
+     "impressions": 28,
+     "position": 16.7
+    },
+    {
+     "key": "2026-02-06",
+     "clicks": 2,
+     "impressions": 26,
+     "position": 14.3
+    },
+    {
+     "key": "2026-02-07",
+     "clicks": 2,
+     "impressions": 21,
+     "position": 14.3
+    },
+    {
+     "key": "2026-02-08",
+     "clicks": 2,
+     "impressions": 29,
+     "position": 15
+    },
+    {
+     "key": "2026-02-09",
+     "clicks": 2,
+     "impressions": 21,
+     "position": 17.4
+    },
+    {
+     "key": "2026-02-10",
+     "clicks": 2,
+     "impressions": 29,
+     "position": 16.1
+    },
+    {
+     "key": "2026-02-11",
+     "clicks": 2,
+     "impressions": 22,
+     "position": 15.6
+    },
+    {
+     "key": "2026-02-12",
+     "clicks": 2,
+     "impressions": 23,
+     "position": 16.9
+    },
+    {
+     "key": "2026-02-13",
+     "clicks": 2,
+     "impressions": 30,
+     "position": 16.3
+    },
+    {
+     "key": "2026-02-14",
+     "clicks": 2,
+     "impressions": 38,
+     "position": 15.5
+    },
+    {
+     "key": "2026-02-15",
+     "clicks": 2,
+     "impressions": 25,
+     "position": 18
+    },
+    {
+     "key": "2026-02-16",
+     "clicks": 2,
+     "impressions": 27,
+     "position": 17.5
+    },
+    {
+     "key": "2026-02-17",
+     "clicks": 2,
+     "impressions": 36,
+     "position": 15.2
+    },
+    {
+     "key": "2026-02-18",
+     "clicks": 2,
+     "impressions": 43,
+     "position": 16.9
+    },
+    {
+     "key": "2026-02-19",
+     "clicks": 2,
+     "impressions": 35,
+     "position": 16.6
+    },
+    {
+     "key": "2026-02-20",
+     "clicks": 2,
+     "impressions": 32,
+     "position": 18.4
+    },
+    {
+     "key": "2026-02-21",
+     "clicks": 2,
+     "impressions": 45,
+     "position": 17.6
+    },
+    {
+     "key": "2026-02-22",
+     "clicks": 2,
+     "impressions": 26,
+     "position": 15.4
+    },
+    {
+     "key": "2026-02-23",
+     "clicks": 2,
+     "impressions": 43,
+     "position": 18.9
+    },
+    {
+     "key": "2026-02-24",
+     "clicks": 2,
+     "impressions": 31,
+     "position": 14.6
+    },
+    {
+     "key": "2026-02-25",
+     "clicks": 2,
+     "impressions": 29,
+     "position": 16.1
+    },
+    {
+     "key": "2026-02-26",
+     "clicks": 2,
+     "impressions": 28,
+     "position": 17.8
+    },
+    {
+     "key": "2026-02-27",
+     "clicks": 2,
+     "impressions": 33,
+     "position": 14.8
+    },
+    {
+     "key": "2026-02-28",
+     "clicks": 2,
+     "impressions": 60,
+     "position": 16.4
+    }
+   ]
+  },
+  "gsc-usa-query-page": {
+   "source": "gsc",
+   "kind": "measured",
+   "dimension": "query_page",
+   "country": "usa",
+   "start": "2026-02-01",
+   "end": "2026-02-28",
+   "file": "gsc_query_page_now.csv",
+   "sha256": "512429d26a83a7066d57cb6f7f3576ea49cb66d20947e61d23a1f3ef3ea2aa7b",
+   "rows": [
+    {
+     "key": "bike repair maple harbor",
+     "page": "https://www.cedarlanecycles.example/repairs/",
+     "clicks": 6,
+     "impressions": 174,
+     "position": 11.4
+    },
+    {
+     "key": "bike repair maple harbor",
+     "page": "https://www.cedarlanecycles.example/",
+     "clicks": 0,
+     "impressions": 40,
+     "position": 20.4
+    },
+    {
+     "key": "e-bike repair near me",
+     "page": "https://www.cedarlanecycles.example/repairs/",
+     "clicks": 2,
+     "impressions": 132,
+     "position": 18.7
+    },
+    {
+     "key": "e-bike repair near me",
+     "page": "https://www.cedarlanecycles.example/",
+     "clicks": 0,
+     "impressions": 40,
+     "position": 27.7
+    },
+    {
+     "key": "e-bike battery not charging",
+     "page": "https://www.cedarlanecycles.example/",
+     "clicks": 1,
+     "impressions": 96,
+     "position": 22.3
+    },
+    {
+     "key": "bike tune up maple harbor",
+     "page": "https://www.cedarlanecycles.example/repairs/",
+     "clicks": 5,
+     "impressions": 78,
+     "position": 9.6
+    },
+    {
+     "key": "bike tune up maple harbor",
+     "page": "https://www.cedarlanecycles.example/",
+     "clicks": 0,
+     "impressions": 40,
+     "position": 18.6
+    },
+    {
+     "key": "cedar lane cycles",
+     "page": "https://www.cedarlanecycles.example/",
+     "clicks": 31,
+     "impressions": 64,
+     "position": 1.2
+    },
+    {
+     "key": "reparación de bicicletas maple harbor",
+     "page": "https://www.cedarlanecycles.example/",
+     "clicks": 1,
+     "impressions": 47,
+     "position": 14.8
+    },
+    {
+     "key": "bike fitting for back pain",
+     "page": "https://www.cedarlanecycles.example/",
+     "clicks": 0,
+     "impressions": 39,
+     "position": 31.5
+    },
+    {
+     "key": "how often should i service my bike",
+     "page": "https://www.cedarlanecycles.example/",
+     "clicks": 0,
+     "impressions": 33,
+     "position": 27.9
+    },
+    {
+     "key": "wheel truing near me",
+     "page": "https://www.cedarlanecycles.example/",
+     "clicks": 1,
+     "impressions": 21,
+     "position": 16.2
+    },
+    {
+     "key": "harbor bike co",
+     "page": "https://www.cedarlanecycles.example/",
+     "clicks": 0,
+     "impressions": 12,
+     "position": 24
+    },
+    {
+     "key": "bike shop open sunday",
+     "page": "https://www.cedarlanecycles.example/",
+     "clicks": 0,
+     "impressions": 9,
+     "position": 19.4
+    }
+   ]
+  },
+  "estimates-usa": {
+   "source": "ubersuggest",
+   "kind": "estimate",
+   "dimension": "query",
+   "country": "usa",
+   "start": "2026-02-01",
+   "end": "2026-02-28",
+   "file": "estimates.csv",
+   "sha256": "d17cf14325953aa63702414ecb7e4ec2463543be213075b3fd05febc055a3e44",
+   "rows": [
+    {
+     "key": "e-bike repair",
+     "volume": 9900,
+     "difficulty": 31
+    },
+    {
+     "key": "e-bike battery not charging",
+     "volume": 1300,
+     "difficulty": 18
+    },
+    {
+     "key": "bike fitting for back pain",
+     "volume": 260,
+     "difficulty": 14
+    },
+    {
+     "key": "reparación de bicicletas",
+     "volume": 720,
+     "difficulty": 12
+    }
+   ]
+  },
+  "dataforseo-usa-en": {
+   "source": "dataforseo",
+   "kind": "estimate",
+   "dimension": "query",
+   "country": "usa",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "file": "DataForSEO API",
+   "sha256": "",
+   "rows": [
+    {
+     "key": "bike repair near me",
+     "volume": 260,
+     "cpc": 1.2,
+     "difficulty": 18,
+     "intent": "commercial",
+     "monthly": [
+      {
+       "month": "2025-01",
+       "volume": 200
+      },
+      {
+       "month": "2025-02",
+       "volume": 200
+      },
+      {
+       "month": "2025-03",
+       "volume": 200
+      },
+      {
+       "month": "2025-04",
+       "volume": 900
+      },
+      {
+       "month": "2025-05",
+       "volume": 200
+      },
+      {
+       "month": "2025-06",
+       "volume": 200
+      },
+      {
+       "month": "2025-07",
+       "volume": 200
+      },
+      {
+       "month": "2025-08",
+       "volume": 200
+      },
+      {
+       "month": "2025-09",
+       "volume": 200
+      },
+      {
+       "month": "2025-10",
+       "volume": 200
+      },
+      {
+       "month": "2025-11",
+       "volume": 200
+      },
+      {
+       "month": "2025-12",
+       "volume": 200
+      }
+     ],
+     "trend_yearly": 12
+    },
+    {
+     "key": "e-bike battery not charging",
+     "volume": 260,
+     "cpc": 1.2,
+     "difficulty": 18,
+     "intent": "commercial",
+     "monthly": [
+      {
+       "month": "2025-01",
+       "volume": 200
+      },
+      {
+       "month": "2025-02",
+       "volume": 200
+      },
+      {
+       "month": "2025-03",
+       "volume": 200
+      },
+      {
+       "month": "2025-04",
+       "volume": 900
+      },
+      {
+       "month": "2025-05",
+       "volume": 200
+      },
+      {
+       "month": "2025-06",
+       "volume": 200
+      },
+      {
+       "month": "2025-07",
+       "volume": 200
+      },
+      {
+       "month": "2025-08",
+       "volume": 200
+      },
+      {
+       "month": "2025-09",
+       "volume": 200
+      },
+      {
+       "month": "2025-10",
+       "volume": 200
+      },
+      {
+       "month": "2025-11",
+       "volume": 200
+      },
+      {
+       "month": "2025-12",
+       "volume": 200
+      }
+     ],
+     "trend_yearly": 12
+    }
+   ],
+   "geography": "USA",
+   "retrieved": "2026-12-24T11:08:03+00:00"
+  }
+ },
+ "keywords": [
+  {
+   "query": "bike repair maple harbor",
+   "topic": "Repairs",
+   "intent": "transactional",
+   "target_page": "/repairs/",
+   "class": "non-brand"
+  },
+  {
+   "query": "e-bike repair near me",
+   "topic": "E-bikes",
+   "intent": "transactional",
+   "target_page": "/repairs/",
+   "class": "non-brand"
+  },
+  {
+   "query": "e-bike battery not charging",
+   "topic": "E-bikes",
+   "intent": "informational",
+   "target_page": "/e-bike-battery-help/",
+   "class": "non-brand",
+   "claimed_new": true
+  },
+  {
+   "query": "bike tune up maple harbor",
+   "topic": "Repairs",
+   "intent": "transactional",
+   "target_page": "/repairs/",
+   "class": "non-brand"
+  },
+  {
+   "query": "cedar lane cycles",
+   "topic": "",
+   "intent": "navigational",
+   "target_page": "/",
+   "class": "brand"
+  },
+  {
+   "query": "reparación de bicicletas maple harbor",
+   "topic": "Spanish",
+   "intent": "transactional",
+   "target_page": "/es/reparacion/",
+   "class": "non-brand"
+  },
+  {
+   "query": "bike fitting for back pain",
+   "topic": "Bike fitting",
+   "intent": "commercial",
+   "target_page": "",
+   "class": "non-brand"
+  },
+  {
+   "query": "how often should i service my bike",
+   "topic": "Repairs",
+   "intent": "informational",
+   "target_page": "/repairs/",
+   "class": "non-brand"
+  },
+  {
+   "query": "wheel truing near me",
+   "topic": "Repairs",
+   "intent": "transactional",
+   "target_page": "/repairs/",
+   "class": "non-brand"
+  },
+  {
+   "query": "harbor bike co",
+   "topic": "",
+   "intent": "navigational",
+   "target_page": "",
+   "class": "competitor"
+  }
+ ],
+ "questions": [
+  {
+   "id": "Q1",
+   "question": "How often should I service my bike?",
+   "source_type": "Search Console",
+   "topic": "Repairs",
+   "evidence": "{{gsc-usa-now|how often should i service my bike|impressions}} impressions, average position {{gsc-usa-now|how often should i service my bike|position}}",
+   "answered": "No"
+  },
+  {
+   "id": "Q2",
+   "question": "Why won’t my e-bike battery charge?",
+   "source_type": "Search Console",
+   "topic": "E-bikes",
+   "evidence": "{{gsc-usa-now|e-bike battery not charging|impressions}} impressions",
+   "answered": "No"
+  },
+  {
+   "id": "Q3",
+   "question": "Do I need an appointment for a tune-up?",
+   "source_type": "Supplied by the business",
+   "topic": "Repairs",
+   "evidence": "Front desk note",
+   "answered": "Partly"
+  }
+ ],
+ "ai_tests": [
+  {
+   "id": "A1",
+   "platform": "Assistant A",
+   "prompt": "Who repairs e-bikes in Maple Harbor?",
+   "status": "tested",
+   "date": "2026-03-02",
+   "region": "USA",
+   "method": "Fictional sample record",
+   "brand_mentioned": true,
+   "brand_recommended": false,
+   "results": [
+    {
+     "url": "https://harborbike.example/ebikes",
+     "type": "citation",
+     "owner": "competitor"
+    },
+    {
+     "url": "https://www.cedarlanecycles.example/repairs/",
+     "type": "search_result",
+     "owner": "client"
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "platform": "Assistant A",
+   "prompt": "Why is my e-bike battery not charging?",
+   "status": "tested",
+   "date": "2026-03-02",
+   "region": "USA",
+   "method": "Fictional sample record",
+   "brand_mentioned": false,
+   "brand_recommended": false,
+   "results": [
+    {
+     "url": "https://batteryhelp.example/guide",
+     "type": "citation",
+     "owner": "other"
+    }
+   ]
+  },
+  {
+   "id": "A3",
+   "platform": "Assistant B",
+   "prompt": "Who repairs e-bikes in Maple Harbor?",
+   "status": "not_tested"
+  }
+ ],
+ "competitors": [
+  {
+   "name": "Harbor Bike Co (fictional)",
+   "url": "https://harborbike.example/ebikes",
+   "strength": "Lists the e-bike brands it services",
+   "weakness": "No battery advice and no Spanish"
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "claim": "The shop services e-bikes and holds spare chargers for testing.",
+   "status": "verified",
+   "source": "Shop owner, onboarding form",
+   "source_type": "client",
+   "checked": "2026-03-02",
+   "used_in": "O2"
+  },
+  {
+   "id": "F2",
+   "claim": "Most local riders own an e-bike.",
+   "status": "assumption"
+  }
+ ],
+ "known_issues": [
+  {
+   "id": "K1",
+   "issue": "Opening hours differ between the footer and contact page",
+   "where": "/contact/",
+   "status": "PENDING",
+   "urgency": "High",
+   "checked": "2026-03-02"
+  }
+ ],
+ "opportunities": [
+  {
+   "id": "O1",
+   "title": "Repair page that answers booking questions",
+   "page": "/repairs/",
+   "why": "“bike repair maple harbor” was shown {{gsc-usa-now|bike repair maple harbor|impressions}} times at an average position of {{gsc-usa-now|bike repair maple harbor|position}}.",
+   "evidence": [
+    {
+     "series": "gsc-usa-now",
+     "key": "bike repair maple harbor"
+    },
+    {
+     "series": "gsc-usa-now",
+     "key": "bike tune up maple harbor"
+    }
+   ],
+   "now": "A short list of services",
+   "change": "What a tune-up includes, how often to book and how drop-off works",
+   "benefit": "Riders who are ready to book can see what happens next",
+   "implementation": {
+    "status": "proposed"
+   }
+  },
+  {
+   "id": "O2",
+   "title": "E-bike charging help",
+   "page": "/e-bike-battery-help/",
+   "why": "People searched for charging faults {{gsc-usa-now|e-bike battery not charging|impressions}} times, and the site has no page on it.",
+   "evidence": [
+    {
+     "series": "gsc-usa-now",
+     "key": "e-bike battery not charging"
+    },
+    {
+     "series": "estimates-usa",
+     "key": "e-bike battery not charging"
+    }
+   ],
+   "now": "No page",
+   "change": "Safe checks at home, and when to bring the bike in",
+   "benefit": "Reaches riders before they choose a shop",
+   "implementation": {
+    "status": "proposed"
+   }
+  },
+  {
+   "id": "O3",
+   "title": "Repairs in Spanish",
+   "page": "/es/reparacion/",
+   "why": "A Spanish repair search was shown {{gsc-usa-now|reparación de bicicletas maple harbor|impressions}} times without a Spanish page.",
+   "evidence": [
+    {
+     "series": "gsc-usa-now",
+     "key": "reparación de bicicletas maple harbor"
+    }
+   ],
+   "now": "No Spanish page",
+   "change": "Services, drop-off and contact details in Spanish",
+   "benefit": "Spanish-speaking riders can book in their language",
+   "implementation": {
+    "status": "proposed"
+   }
+  }
+ ],
+ "content": [
+  {
+   "opportunity": "O1",
+   "status": "draft",
+   "language": "en",
+   "url": "/repairs/",
+   "page_exists": true,
+   "title": "Bike Repair in Maple Harbor | Cedar Lane Cycles",
+   "meta_description": "Tune-ups, brakes, gears and wheels in Maple Harbor. See what a tune-up covers and how drop-off works.",
+   "h1": "Bike repair in Maple Harbor",
+   "main_keyword": "bike repair maple harbor",
+   "supporting_keywords": [
+    "bike tune up maple harbor",
+    "wheel truing near me"
+   ],
+   "objective": "Help a rider decide what to book.",
+   "keep_replace_add": [
+    {
+     "section": "Service list",
+     "action": "keep",
+     "change": "No change"
+    },
+    {
+     "section": "Introduction",
+     "action": "replace",
+     "change": "Use the first paragraph below"
+    },
+    {
+     "section": "What a tune-up covers",
+     "action": "add",
+     "change": "Use the new table"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Bring your bike in, and a mechanic will check it with you before any work starts."
+    },
+    {
+     "type": "h2",
+     "text": "What does a tune-up cover?"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Part",
+      "What we do"
+     ],
+     "rows": [
+      [
+       "Brakes",
+       "Adjust and test"
+      ],
+      [
+       "Gears",
+       "Adjust the shifting"
+      ],
+      [
+       "Wheels",
+       "Check that they run straight"
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "How does drop-off work?"
+    },
+    {
+     "type": "steps",
+     "items": [
+      "Book a time or walk in.",
+      "Tell us what you’ve noticed.",
+      "We call you before any extra work."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "[Book a repair](/contact/)."
+    }
+   ],
+   "incoming_links": [
+    {
+     "page": "/",
+     "text": "Bike repairs",
+     "status": "exists"
+    },
+    {
+     "page": "/shop/",
+     "text": "bike repair in Maple Harbor",
+     "status": "missing"
+    }
+   ],
+   "review": [
+    {
+     "who": "shop owner",
+     "what": "Confirm the services, turnaround times and warranty wording."
+    }
+   ],
+   "acceptance": [
+    {
+     "check": "Head",
+     "passes_when": "New title and description, one H1"
+    },
+    {
+     "check": "Copy",
+     "passes_when": "Matches the approved text, with no notes or blanks"
+    }
+   ]
+  },
+  {
+   "opportunity": "O2",
+   "status": "draft",
+   "language": "en",
+   "url": "/e-bike-battery-help/",
+   "page_exists": false,
+   "title": "E-Bike Battery Not Charging? What to Check First",
+   "meta_description": "Safe checks to try at home when an e-bike won’t charge, and when to bring it to our Maple Harbor shop.",
+   "h1": "E-bike battery not charging? Start here",
+   "main_keyword": "e-bike battery not charging",
+   "supporting_keywords": [],
+   "objective": "Give safe first checks, then a clear next step.",
+   "keep_replace_add": [
+    {
+     "section": "Whole page",
+     "action": "add",
+     "change": "New page"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Check the outlet and the charger light first. If the battery is hot, swollen or damaged, don’t charge it."
+    },
+    {
+     "type": "h2",
+     "text": "What can I check at home?"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "The outlet works with another device.",
+      "The charger light comes on.",
+      "The charging port is clean and dry."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Still not charging? [Bring it in](/contact/), and we’ll test it with a spare charger."
+    }
+   ],
+   "incoming_links": [
+    {
+     "page": "/repairs/",
+     "text": "e-bike won’t charge",
+     "status": "missing"
+    }
+   ],
+   "review": [
+    {
+     "who": "shop owner",
+     "what": "Confirm the services, turnaround times and warranty wording."
+    }
+   ],
+   "acceptance": [
+    {
+     "check": "Head",
+     "passes_when": "New title and description, one H1"
+    },
+    {
+     "check": "Copy",
+     "passes_when": "Matches the approved text, with no notes or blanks"
+    }
+   ]
+  },
+  {
+   "opportunity": "O3",
+   "status": "draft",
+   "language": "es",
+   "url": "/es/reparacion/",
+   "page_exists": false,
+   "title": "Reparación de bicicletas en Maple Harbor",
+   "meta_description": "Reparamos bicicletas en Maple Harbor. Atención en español. Pide tu cita o trae tu bicicleta al taller.",
+   "h1": "Reparación de bicicletas en Maple Harbor",
+   "main_keyword": "reparación de bicicletas maple harbor",
+   "supporting_keywords": [],
+   "objective": "Let Spanish speakers book a repair.",
+   "keep_replace_add": [
+    {
+     "section": "Whole page",
+     "action": "add",
+     "change": "New page"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Trae tu bicicleta y un mecánico la revisará contigo antes de empezar."
+    },
+    {
+     "type": "h2",
+     "text": "¿Qué reparamos?"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Frenos y cambios",
+      "Ruedas",
+      "Bicicletas eléctricas"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "[Pide tu cita](/contact/)."
+    }
+   ],
+   "incoming_links": [],
+   "review": [
+    {
+     "who": "shop owner",
+     "what": "Confirm the services, turnaround times and warranty wording."
+    },
+    {
+     "who": "fluent Spanish reader",
+     "what": "Check the wording before it goes live."
+    }
+   ],
+   "acceptance": [
+    {
+     "check": "Head",
+     "passes_when": "New title and description, one H1"
+    },
+    {
+     "check": "Copy",
+     "passes_when": "Matches the approved text, with no notes or blanks"
+    }
+   ]
+  }
+ ],
+ "approvals": [
+  {
+   "what": "Approve the three drafts",
+   "who": "Shop owner"
+  },
+  {
+   "what": "Confirm who reviews the Spanish page",
+   "who": "Shop owner"
+  }
+ ],
+ "client_questions": [
+  "Which e-bike brands do you service?"
+ ],
+ "changes": [],
+ "gaps": [
+  {
+   "gap": "No local page explains charging faults",
+   "evidence": "{{gsc-usa-now|e-bike battery not charging|impressions}} impressions and no page about it",
+   "original_value": "The bench steps the mechanics follow before they sell a battery",
+   "checked": "2026-03-02"
+  }
+ ],
+ "limitations": [
+  "Cedar Lane Cycles is a made-up business. Every figure, page and provider reply in this workspace is fictional.",
+  "Search data covers 56 days. That allows one comparison of two 28-day periods."
+ ],
+ "sources": [
+  {
+   "id": "dataforseo-fe36158fa7659355",
+   "provider": "dataforseo",
+   "endpoint": "keyword_overview",
+   "path": "dataforseo_labs/google/keyword_overview/live",
+   "retrieved": "2026-12-24T11:08:03+00:00",
+   "geography": "USA",
+   "language": "en",
+   "device": "",
+   "kind": "estimate",
+   "fresh_days": 30,
+   "cost_usd": "0.010000",
+   "limits": [
+    "Modelled figures, not visits or measurements."
+   ]
+  },
+  {
+   "id": "dataforseo-6e9ee3dee73a8493",
+   "provider": "dataforseo",
+   "endpoint": "serp",
+   "path": "serp/google/organic/live/advanced",
+   "retrieved": "2026-12-24T11:08:03+00:00",
+   "geography": "USA",
+   "language": "en",
+   "device": "desktop",
+   "kind": "observed",
+   "fresh_days": 7,
+   "cost_usd": "0.002000",
+   "limits": [
+    "What was seen once, at that time and place. Results vary by person, place and day."
+   ]
+  },
+  {
+   "id": "dataforseo-80ae39d5b7b2c422",
+   "provider": "dataforseo",
+   "endpoint": "maps",
+   "path": "serp/google/maps/live/advanced",
+   "retrieved": "2026-12-24T11:08:03+00:00",
+   "geography": "USA",
+   "language": "en",
+   "device": "",
+   "kind": "observed",
+   "fresh_days": 7,
+   "cost_usd": "0.002000",
+   "limits": [
+    "What was seen once, at that time and place. Results vary by person, place and day."
+   ]
+  },
+  {
+   "id": "dataforseo-a5a0ead1a5865076",
+   "provider": "dataforseo",
+   "endpoint": "keyword_gap",
+   "path": "dataforseo_labs/google/domain_intersection/live",
+   "retrieved": "2026-12-24T11:08:03+00:00",
+   "geography": "USA",
+   "language": "en",
+   "device": "",
+   "kind": "estimate",
+   "fresh_days": 30,
+   "cost_usd": "0.010000",
+   "limits": [
+    "Modelled figures, not visits or measurements."
+   ]
+  },
+  {
+   "id": "dataforseo-0d4b1f22f52c2d2a",
+   "provider": "dataforseo",
+   "endpoint": "backlink_gap",
+   "path": "backlinks/domain_intersection/live",
+   "retrieved": "2026-12-24T11:08:03+00:00",
+   "geography": "not specific to a place",
+   "language": "",
+   "device": "",
+   "kind": "estimate",
+   "fresh_days": 30,
+   "cost_usd": "0.010000",
+   "limits": [
+    "Modelled figures, not visits or measurements."
+   ]
+  },
+  {
+   "id": "dataforseo-d5db9971b4ebc5b6",
+   "provider": "dataforseo",
+   "endpoint": "page_audit",
+   "path": "on_page/instant_pages",
+   "retrieved": "2026-12-24T11:08:03+00:00",
+   "geography": "not specific to a place",
+   "language": "",
+   "device": "",
+   "kind": "observed",
+   "fresh_days": 14,
+   "cost_usd": "0.000125",
+   "limits": [
+    "What was seen once, at that time and place. Results vary by person, place and day."
+   ]
+  },
+  {
+   "id": "dataforseo-3ae4c6bca091eedf",
+   "provider": "dataforseo",
+   "endpoint": "top_pages",
+   "path": "dataforseo_labs/google/relevant_pages/live",
+   "retrieved": "2026-12-24T11:08:03+00:00",
+   "geography": "USA",
+   "language": "en",
+   "device": "",
+   "kind": "estimate",
+   "fresh_days": 30,
+   "cost_usd": "0.010000",
+   "limits": [
+    "Modelled figures, not visits or measurements."
+   ]
+  }
+ ],
+ "provider_status": [
+  {
+   "id": "bing",
+   "provider": "Bing Webmaster Tools",
+   "state": "Not set up",
+   "evidence": "measured",
+   "cost": "Free",
+   "detail": "missing BING_WEBMASTER_API_KEY",
+   "used_for": "Bing performance of the client's own site",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ubersuggest",
+   "provider": "Ubersuggest",
+   "state": "Available",
+   "evidence": "estimate",
+   "cost": "Uses your plan's allowance",
+   "detail": "connected in this session",
+   "used_for": "Demand and historical trends, Difficulty and CPC, Related and long-tail searches, Organic and SERP competitors, Searches competitors rank for and the client doesn't, Links and referring domains, Sources used in AI answers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "composio",
+   "provider": "Composio",
+   "state": "Not connected",
+   "evidence": "that of the source",
+   "cost": "Uses your plan's allowance",
+   "detail": "connect Composio, then connect the accounts you want to use inside it. It carries other sources: label the data with the real one",
+   "used_for": "connector",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "gbp",
+   "provider": "Google Business Profile",
+   "state": "Not connected",
+   "evidence": "measured",
+   "cost": "Free",
+   "detail": "use a connector that offers it, or export the performance report. Google must approve each project before it can use the API directly",
+   "used_for": "Google Business Profile performance, Business listing details",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "mcp",
+   "provider": "Other connected tools (MCP)",
+   "state": "Not connected",
+   "evidence": "that of the source",
+   "cost": "Uses your plan's allowance",
+   "detail": "any connector you add in your settings",
+   "used_for": "connector",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "manual",
+   "provider": "CSV and Excel files",
+   "state": "Available",
+   "evidence": "measured",
+   "cost": "Free",
+   "detail": "no account needed",
+   "used_for": "import",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "web",
+   "provider": "Public web pages",
+   "state": "Available",
+   "evidence": "observed",
+   "cost": "Free",
+   "detail": "no account needed",
+   "used_for": "Whether a change is live, Live results for one place, language and device, Organic and SERP competitors, Sources used in AI answers, Questions people ask, Indexability, metadata, links and duplicates, Business listing details",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dataforseo",
+   "provider": "DataForSEO",
+   "state": "Available",
+   "evidence": "estimate",
+   "cost": "Paid. Needs approval each time",
+   "detail": "credentials from environment, not tested yet. Paid requests are possible after approval",
+   "used_for": "Demand and historical trends, Difficulty and CPC, Search intent, Related and long-tail searches, Seasonal demand, Searches competitors rank for and the client doesn't, Organic and SERP competitors, Live results for one place, language and device, Google Maps and local pack, Sources used in AI answers, Business listing details, Links and referring domains, Indexability, metadata, links and duplicates, Questions people ask",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "gsc",
+   "provider": "Google Search Console",
+   "state": "Available",
+   "evidence": "measured",
+   "cost": "Free",
+   "detail": "connected in this session",
+   "used_for": "Google search performance of the client's own site, Related and long-tail searches, Questions people ask, Seasonal demand",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ga4",
+   "provider": "Google Analytics 4",
+   "state": "Not connected",
+   "evidence": "measured",
+   "cost": "Free",
+   "detail": "connect an Analytics connector, set GOOGLE_APPLICATION_CREDENTIALS and GA4_PROPERTY_ID, or export the report",
+   "used_for": "What visitors do on the site, and conversions",
+   "checked": "2026-12-24"
+  }
+ ],
+ "api_usage": [
+  {
+   "when": "2026-12-24T11:08:03+00:00",
+   "provider": "dataforseo",
+   "endpoint": "keyword_overview",
+   "result": "done",
+   "cost_usd": "0.010000",
+   "note": ""
+  },
+  {
+   "when": "2026-12-24T11:08:03+00:00",
+   "provider": "dataforseo",
+   "endpoint": "serp",
+   "result": "done",
+   "cost_usd": "0.002000",
+   "note": ""
+  },
+  {
+   "when": "2026-12-24T11:08:03+00:00",
+   "provider": "dataforseo",
+   "endpoint": "maps",
+   "result": "done",
+   "cost_usd": "0.002000",
+   "note": ""
+  },
+  {
+   "when": "2026-12-24T11:08:03+00:00",
+   "provider": "dataforseo",
+   "endpoint": "keyword_gap",
+   "result": "done",
+   "cost_usd": "0.010000",
+   "note": ""
+  },
+  {
+   "when": "2026-12-24T11:08:03+00:00",
+   "provider": "dataforseo",
+   "endpoint": "backlink_gap",
+   "result": "done",
+   "cost_usd": "0.010000",
+   "note": ""
+  },
+  {
+   "when": "2026-12-24T11:08:03+00:00",
+   "provider": "dataforseo",
+   "endpoint": "page_audit",
+   "result": "done",
+   "cost_usd": "0.000125",
+   "note": ""
+  },
+  {
+   "when": "2026-12-24T11:08:03+00:00",
+   "provider": "dataforseo",
+   "endpoint": "top_pages",
+   "result": "done",
+   "cost_usd": "0.010000",
+   "note": ""
+  }
+ ],
+ "keyword_opportunities": [
+  {
+   "query": "bike repair maple harbor",
+   "cluster": [
+    "bike repair near me",
+    "bike repair"
+   ],
+   "topic": "Repairs",
+   "score": 63,
+   "confidence": "medium",
+   "why_selected": "Already shown at average position 11.4; transactional intent; shown 184 times in the period.",
+   "action": "Improve /repairs",
+   "page": "/repairs",
+   "blocked": false,
+   "cannibalization": false,
+   "season": "",
+   "impressions": 184,
+   "position": 11.4,
+   "volume": null,
+   "difficulty": null,
+   "cpc": null,
+   "factors": {
+    "visibility": {
+     "score": 4.5,
+     "basis": "measured",
+     "why": "already shown at average position 11.4"
+    },
+    "demand": {
+     "score": 4.2,
+     "basis": "measured",
+     "why": "shown 184 times in the period"
+    },
+    "intent": {
+     "score": 5,
+     "basis": "estimate",
+     "why": "transactional intent"
+    },
+    "content_gap": {
+     "score": 2,
+     "basis": "measured",
+     "why": "a page already shows for it"
+    },
+    "local": {
+     "score": 5,
+     "basis": "judgment",
+     "why": "names the service area"
+    },
+    "ai_citation": {
+     "score": 5,
+     "basis": "observed",
+     "why": "an AI answer cites a competitor, not this site"
+    }
+   },
+   "unknown": [
+    "relevance",
+    "competition",
+    "conversion",
+    "ease"
+   ]
+  },
+  {
+   "query": "bike tune up maple harbor",
+   "cluster": [],
+   "topic": "Repairs",
+   "score": 61,
+   "confidence": "medium",
+   "why_selected": "Already shown at average position 9.6; transactional intent; shown 88 times in the period.",
+   "action": "Several pages show for this: /repairs, /. Choose one main page before adding anything",
+   "page": "/repairs",
+   "blocked": false,
+   "cannibalization": true,
+   "season": "",
+   "impressions": 88,
+   "position": 9.6,
+   "volume": null,
+   "difficulty": null,
+   "cpc": null,
+   "factors": {
+    "visibility": {
+     "score": 5,
+     "basis": "measured",
+     "why": "already shown at average position 9.6"
+    },
+    "demand": {
+     "score": 3.7,
+     "basis": "measured",
+     "why": "shown 88 times in the period"
+    },
+    "intent": {
+     "score": 5,
+     "basis": "estimate",
+     "why": "transactional intent"
+    },
+    "content_gap": {
+     "score": 2,
+     "basis": "measured",
+     "why": "a page already shows for it"
+    },
+    "local": {
+     "score": 5,
+     "basis": "judgment",
+     "why": "names the service area"
+    }
+   },
+   "unknown": [
+    "relevance",
+    "competition",
+    "conversion",
+    "ai_citation",
+    "ease"
+   ]
+  },
+  {
+   "query": "e-bike repair near me",
+   "cluster": [
+    "e-bike repair"
+   ],
+   "topic": "E-bikes",
+   "score": 59,
+   "confidence": "medium",
+   "why_selected": "Already shown at average position 18.7; transactional intent; shown 142 times in the period.",
+   "action": "Several pages show for this: /repairs, /. Choose one main page before adding anything",
+   "page": "/repairs",
+   "blocked": false,
+   "cannibalization": true,
+   "season": "",
+   "impressions": 142,
+   "position": 18.7,
+   "volume": null,
+   "difficulty": null,
+   "cpc": null,
+   "factors": {
+    "visibility": {
+     "score": 4.5,
+     "basis": "measured",
+     "why": "already shown at average position 18.7"
+    },
+    "demand": {
+     "score": 4.0,
+     "basis": "measured",
+     "why": "shown 142 times in the period"
+    },
+    "intent": {
+     "score": 5,
+     "basis": "estimate",
+     "why": "transactional intent"
+    },
+    "content_gap": {
+     "score": 2,
+     "basis": "measured",
+     "why": "a page already shows for it"
+    },
+    "local": {
+     "score": 5,
+     "basis": "judgment",
+     "why": "names the service area"
+    }
+   },
+   "unknown": [
+    "relevance",
+    "competition",
+    "conversion",
+    "ai_citation",
+    "ease"
+   ]
+  },
+  {
+   "query": "reparación de bicicletas maple harbor",
+   "cluster": [
+    "reparación de bicicletas"
+   ],
+   "topic": "Spanish",
+   "score": 58,
+   "confidence": "medium",
+   "why_selected": "Already shown at average position 14.8; transactional intent; shown 47 times in the period.",
+   "action": "Improve /",
+   "page": "/",
+   "blocked": false,
+   "cannibalization": false,
+   "season": "",
+   "impressions": 47,
+   "position": 14.8,
+   "volume": null,
+   "difficulty": null,
+   "cpc": null,
+   "factors": {
+    "visibility": {
+     "score": 4.5,
+     "basis": "measured",
+     "why": "already shown at average position 14.8"
+    },
+    "demand": {
+     "score": 3.4,
+     "basis": "measured",
+     "why": "shown 47 times in the period"
+    },
+    "intent": {
+     "score": 5,
+     "basis": "estimate",
+     "why": "transactional intent"
+    },
+    "content_gap": {
+     "score": 2,
+     "basis": "measured",
+     "why": "a page already shows for it"
+    },
+    "local": {
+     "score": 5,
+     "basis": "judgment",
+     "why": "names the service area"
+    }
+   },
+   "unknown": [
+    "relevance",
+    "competition",
+    "conversion",
+    "ai_citation",
+    "ease"
+   ]
+  },
+  {
+   "query": "bike fitting maple harbor",
+   "cluster": [],
+   "topic": "",
+   "score": 56,
+   "confidence": "low",
+   "why_selected": "1 competitor ranks for it and this site wasn't seen; difficulty 12 of 100 (estimate); commercial intent.",
+   "action": "No page found. Open the site to confirm, then consider a new page",
+   "page": "",
+   "blocked": false,
+   "cannibalization": false,
+   "season": "",
+   "impressions": null,
+   "position": null,
+   "volume": 170,
+   "difficulty": 12,
+   "cpc": 1.2,
+   "factors": {
+    "demand": {
+     "score": 3.5,
+     "basis": "estimate",
+     "why": "about 170 searches a month (estimate)"
+    },
+    "intent": {
+     "score": 4,
+     "basis": "estimate",
+     "why": "commercial intent"
+    },
+    "competition": {
+     "score": 4.5,
+     "basis": "estimate",
+     "why": "difficulty 12 of 100 (estimate)"
+    },
+    "content_gap": {
+     "score": 5,
+     "basis": "estimate",
+     "why": "1 competitor ranks for it and this site wasn't seen"
+    },
+    "local": {
+     "score": 5,
+     "basis": "judgment",
+     "why": "names the service area"
+    }
+   },
+   "unknown": [
+    "visibility",
+    "relevance",
+    "conversion",
+    "ai_citation",
+    "ease"
+   ]
+  },
+  {
+   "query": "wheel truing near me",
+   "cluster": [],
+   "topic": "Repairs",
+   "score": 56,
+   "confidence": "medium",
+   "why_selected": "Already shown at average position 16.2; transactional intent; shown 21 times in the period.",
+   "action": "Improve /",
+   "page": "/",
+   "blocked": false,
+   "cannibalization": false,
+   "season": "",
+   "impressions": 21,
+   "position": 16.2,
+   "volume": null,
+   "difficulty": null,
+   "cpc": null,
+   "factors": {
+    "visibility": {
+     "score": 4.5,
+     "basis": "measured",
+     "why": "already shown at average position 16.2"
+    },
+    "demand": {
+     "score": 2.9,
+     "basis": "measured",
+     "why": "shown 21 times in the period"
+    },
+    "intent": {
+     "score": 5,
+     "basis": "estimate",
+     "why": "transactional intent"
+    },
+    "content_gap": {
+     "score": 2,
+     "basis": "measured",
+     "why": "a page already shows for it"
+    },
+    "local": {
+     "score": 5,
+     "basis": "judgment",
+     "why": "names the service area"
+    }
+   },
+   "unknown": [
+    "relevance",
+    "competition",
+    "conversion",
+    "ai_citation",
+    "ease"
+   ]
+  },
+  {
+   "query": "bike shop open sunday",
+   "cluster": [],
+   "topic": "",
+   "score": 51,
+   "confidence": "medium",
+   "why_selected": "Already shown at average position 19.4; reads as transactional from its words; shown 9 times in the period.",
+   "action": "Improve /",
+   "page": "/",
+   "blocked": false,
+   "cannibalization": false,
+   "season": "",
+   "impressions": 9,
+   "position": 19.4,
+   "volume": null,
+   "difficulty": null,
+   "cpc": null,
+   "factors": {
+    "visibility": {
+     "score": 4.5,
+     "basis": "measured",
+     "why": "already shown at average position 19.4"
+    },
+    "demand": {
+     "score": 2.4,
+     "basis": "measured",
+     "why": "shown 9 times in the period"
+    },
+    "intent": {
+     "score": 5,
+     "basis": "judgment",
+     "why": "reads as transactional from its words"
+    },
+    "content_gap": {
+     "score": 2,
+     "basis": "measured",
+     "why": "a page already shows for it"
+    },
+    "local": {
+     "score": 2,
+     "basis": "judgment",
+     "why": "has no place in it"
+    }
+   },
+   "unknown": [
+    "relevance",
+    "competition",
+    "conversion",
+    "ai_citation",
+    "ease"
+   ]
+  },
+  {
+   "query": "bike fitting for back pain",
+   "cluster": [],
+   "topic": "Bike fitting",
+   "score": 49,
+   "confidence": "medium",
+   "why_selected": "Already shown at average position 31.5; difficulty 14 of 100 (estimate); commercial intent.",
+   "action": "Improve /",
+   "page": "/",
+   "blocked": false,
+   "cannibalization": false,
+   "season": "",
+   "impressions": 39,
+   "position": 31.5,
+   "volume": 260,
+   "difficulty": 14,
+   "cpc": null,
+   "factors": {
+    "visibility": {
+     "score": 3,
+     "basis": "measured",
+     "why": "already shown at average position 31.5"
+    },
+    "demand": {
+     "score": 3.7,
+     "basis": "estimate",
+     "why": "about 260 searches a month (estimate)"
+    },
+    "intent": {
+     "score": 4,
+     "basis": "estimate",
+     "why": "commercial intent"
+    },
+    "competition": {
+     "score": 4.4,
+     "basis": "estimate",
+     "why": "difficulty 14 of 100 (estimate)"
+    },
+    "content_gap": {
+     "score": 2,
+     "basis": "measured",
+     "why": "a page already shows for it"
+    },
+    "local": {
+     "score": 2,
+     "basis": "judgment",
+     "why": "has no place in it"
+    }
+   },
+   "unknown": [
+    "relevance",
+    "conversion",
+    "ai_citation",
+    "ease"
+   ]
+  },
+  {
+   "query": "e-bike battery not charging",
+   "cluster": [],
+   "topic": "E-bikes",
+   "score": 48,
+   "confidence": "medium",
+   "why_selected": "Already shown at average position 22.3; about 1,300 searches a month (estimate); difficulty 18 of 100 (estimate).",
+   "action": "Improve /",
+   "page": "/",
+   "blocked": false,
+   "cannibalization": false,
+   "season": "April, about 3.5 times the average",
+   "impressions": 96,
+   "position": 22.3,
+   "volume": 1300,
+   "difficulty": 18,
+   "cpc": 1.2,
+   "factors": {
+    "visibility": {
+     "score": 3,
+     "basis": "measured",
+     "why": "already shown at average position 22.3"
+    },
+    "demand": {
+     "score": 4.4,
+     "basis": "estimate",
+     "why": "about 1,300 searches a month (estimate)"
+    },
+    "intent": {
+     "score": 3,
+     "basis": "estimate",
+     "why": "informational intent"
+    },
+    "competition": {
+     "score": 4.3,
+     "basis": "estimate",
+     "why": "difficulty 18 of 100 (estimate)"
+    },
+    "content_gap": {
+     "score": 2,
+     "basis": "measured",
+     "why": "a page already shows for it"
+    },
+    "local": {
+     "score": 2,
+     "basis": "judgment",
+     "why": "has no place in it"
+    }
+   },
+   "unknown": [
+    "relevance",
+    "conversion",
+    "ai_citation",
+    "ease"
+   ]
+  },
+  {
+   "query": "how often should i service my bike",
+   "cluster": [],
+   "topic": "Repairs",
+   "score": 40,
+   "confidence": "medium",
+   "why_selected": "Already shown at average position 27.9; shown 33 times in the period; informational intent.",
+   "action": "Improve /",
+   "page": "/",
+   "blocked": false,
+   "cannibalization": false,
+   "season": "",
+   "impressions": 33,
+   "position": 27.9,
+   "volume": null,
+   "difficulty": null,
+   "cpc": null,
+   "factors": {
+    "visibility": {
+     "score": 3,
+     "basis": "measured",
+     "why": "already shown at average position 27.9"
+    },
+    "demand": {
+     "score": 3.1,
+     "basis": "measured",
+     "why": "shown 33 times in the period"
+    },
+    "intent": {
+     "score": 3,
+     "basis": "estimate",
+     "why": "informational intent"
+    },
+    "content_gap": {
+     "score": 2,
+     "basis": "measured",
+     "why": "a page already shows for it"
+    },
+    "local": {
+     "score": 2,
+     "basis": "judgment",
+     "why": "has no place in it"
+    }
+   },
+   "unknown": [
+    "relevance",
+    "competition",
+    "conversion",
+    "ai_citation",
+    "ease"
+   ]
+  }
+ ],
+ "research": {
+  "serp_observations": [
+   {
+    "query": "bike repair maple harbor",
+    "client_position": 2,
+    "client_url": "https://www.cedarlanecycles.example/repairs?utm_source=x",
+    "results_read": 2,
+    "features": [
+     "ai_overview",
+     "local_pack",
+     "people_also_ask",
+     "related_searches"
+    ],
+    "ai_overview": true,
+    "seen": "2026-02-20 10:00:00 +00:00",
+    "top": [
+     {
+      "position": 1,
+      "domain": "harborbikeco.example",
+      "url": "https://www.harborbikeco.example/repairs?utm_source=x"
+     },
+     {
+      "position": 2,
+      "domain": "cedarlanecycles.example",
+      "url": "https://www.cedarlanecycles.example/repairs?utm_source=x"
+     }
+    ],
+    "questions": [
+     "How long does a bike repair take?"
+    ],
+    "related": [
+     "mobile bike repair"
+    ],
+    "src": "dataforseo-6e9ee3dee73a8493"
+   }
+  ],
+  "ai_citations": [
+   {
+    "platform": "Google AI Overview",
+    "query": "bike repair maple harbor",
+    "url": "https://harborbikeco.example/fitting",
+    "domain": "harborbikeco.example",
+    "type": "citation",
+    "owner": "competitor",
+    "brand_mentioned": true,
+    "src": "dataforseo-6e9ee3dee73a8493"
+   },
+   {
+    "platform": "Google AI Overview",
+    "query": "bike repair maple harbor",
+    "url": "https://bikeforum.example/t/9",
+    "domain": "bikeforum.example",
+    "type": "citation",
+    "owner": "other",
+    "brand_mentioned": true,
+    "src": "dataforseo-6e9ee3dee73a8493"
+   }
+  ],
+  "local_visibility": [
+   {
+    "query": "bike repair maple harbor",
+    "surface": "local pack",
+    "client_position": null,
+    "results_read": 1,
+    "top": [
+     {
+      "position": 1,
+      "name": "Harbor Bike Co",
+      "domain": "harborbikeco.example",
+      "rating": 4.4,
+      "reviews": 51,
+      "address": null,
+      "phone": "+1 555-0100"
+     }
+    ],
+    "src": "dataforseo-6e9ee3dee73a8493"
+   },
+   {
+    "query": "bike repair",
+    "surface": "Google Maps",
+    "client_position": 2,
+    "results_read": 2,
+    "top": [
+     {
+      "position": 1,
+      "name": "Harbor Bike Co",
+      "domain": "harborbikeco.example",
+      "rating": 4.4,
+      "reviews": null,
+      "address": null,
+      "phone": null
+     },
+     {
+      "position": 2,
+      "name": "Cedar Lane Cycles",
+      "domain": "cedarlanecycles.example",
+      "rating": null,
+      "reviews": null,
+      "address": null,
+      "phone": "+1 555-0101"
+     }
+    ],
+    "src": "dataforseo-80ae39d5b7b2c422"
+   }
+  ],
+  "competitor_gaps": [
+   {
+    "query": "bike fitting maple harbor",
+    "competitor": "harborbikeco.example",
+    "competitor_position": 4,
+    "competitor_url": "https://www.harborbikeco.example/fitting",
+    "client_position": null,
+    "volume": 170,
+    "difficulty": 12,
+    "intent": "commercial",
+    "cpc": 1.2,
+    "src": "dataforseo-a5a0ead1a5865076"
+   }
+  ],
+  "backlink_opportunities": [
+   {
+    "domain": "ridersguild.example",
+    "links_to": [
+     "harborbikeco.example"
+    ],
+    "rank": 140,
+    "spam_score": 1,
+    "src": "dataforseo-0d4b1f22f52c2d2a"
+   }
+  ],
+  "technical": [
+   {
+    "url": "https://www.cedarlanecycles.example/repairs/",
+    "issue": "No H1",
+    "severity": "medium",
+    "detail": "Repairs",
+    "src": "dataforseo-d5db9971b4ebc5b6"
+   }
+  ],
+  "competitor_pages": [
+   {
+    "domain": "harborbikeco.example",
+    "url": "https://www.harborbikeco.example/fitting",
+    "ranking_searches": 12,
+    "est_visits": 310.4,
+    "src": "dataforseo-3ae4c6bca091eedf"
+   }
+  ]
+ }
+}

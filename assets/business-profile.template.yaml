@@ -1,0 +1,64 @@
+# Business profile. One file per client. Replace every FILL_IN.
+# Never put passwords or API keys here. Connections are made in your Claude settings.
+
+business:
+  name: "FILL_IN"
+  website: "FILL_IN"               # https://www.example.com
+  industry: "FILL_IN"
+  model: "FILL_IN"                 # local_service | b2b | ecommerce | saas | publisher | multi_location | other
+  website_maturity: "unknown"      # new (under 6 months) | growing | established | unknown
+  brand_terms: []                  # names people search for this business by
+  competitor_terms: []             # competitor names, used to classify searches
+  public_emails: []                # email addresses that may appear in the files
+
+locations:
+  primary_market: "FILL_IN"        # country code used to filter data, such as usa, gbr or mex
+  offices: []
+  service_areas: []                # cities or regions, or "nationwide" / "online"
+
+offerings: []                      # products and services, most important first
+audience: []                       # who buys, and what they need
+languages: []                      # such as en, es. List only languages the business can serve
+conversion_goals: []               # such as call, booking, quote request, purchase
+
+pricing:
+  policy: "FILL_IN"                # public | ranges_only | on_request | never
+  notes: ""                        # what to say instead of a price
+
+brand_voice:
+  tone: ""
+  use: []
+  avoid: []
+
+regulatory:
+  regulated: false                 # true for health, finance, insurance, legal, medical, and similar
+  rules: []                        # laws, regulators or company rules that apply
+  reviewers: []                    # roles that approve content, such as "licensed advisor"
+  required_disclosures: []         # exact text that has to stay on the pages
+
+# Rules only this business has. "forbid" holds text patterns (regular expressions) checked in every file.
+restrictions: []
+#  - rule: "Don't call the shop an official dealer"
+#    forbid: ["official .{0,20}dealer"]
+#    scope: all                    # all | page_copy
+
+known_issues: []                   # - {issue: "", status: pending, urgency: ""}
+previous_recommendations: []       # - {issue: "", status: live, date: ""}
+
+data_connections:                  # yes | no | import
+  google_search_console: "no"
+  bing_webmaster_tools: "no"
+  ubersuggest: "no"
+  composio: "no"
+  google_analytics: "no"
+  google_business_profile: "no"
+  dataforseo: "no"                 # optional and paid. Credentials never go in this file
+  browser: "no"
+  ai_search_tools: []
+
+spending:
+  additional_limit: 0              # US dollars per run above allowances already included. 0 means no paid requests
+
+reports:
+  page_size: letter                # letter | a4
+  font_path: ""                    # only for languages the default font can't draw

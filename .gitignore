@@ -1,7 +1,56 @@
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+id_rsa*
+id_ed25519*
+client_secret*.json
+credentials*.json
+service-account*.json
+service_account*.json
+application_default_credentials.json
+.netrc
+.npmrc
+.pypirc
+
+# Private client work and research data
+clients/
+!/examples/workspace/clients/
+/examples/workspace/clients/*
+!/examples/workspace/clients/Cedar_Lane_Cycles/
+PRIVATE_*
+usage.jsonl
+ledger.json
+ledger.lock
+preferences.json
+cache/
+exports/
+*.har
+
+# Spending state, if someone points it here
+.state/
+
+# Built packages
+dist/
+*.zip
+!/search-intelligence-ai-visibility.zip
+*.skill
+
+# Tools
 __pycache__/
 *.py[cod]
 .venv/
-.env
-clients/
-deliverables/
-runs/
+venv/
+.pytest_cache/
+.coverage
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+~$*
+.claude/settings.local.json

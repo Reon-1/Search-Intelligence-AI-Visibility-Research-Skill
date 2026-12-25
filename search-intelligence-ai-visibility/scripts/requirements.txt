@@ -1,6 +1,0 @@
-pyyaml
-openpyxl
-xlsxwriter
-python-docx
-reportlab
-pypdf

@@ -1,0 +1,5 @@
+# Only for reading Search Console or Analytics directly with your own Google credentials
+google-auth>=2.23
+requests>=2.31
+# Only if you keep credentials in the system keychain
+keyring>=24

@@ -1,60 +1,73 @@
 # Search Intelligence & AI Visibility Research
 
-A Claude skill that helps you decide which three website changes to prioritize for search and AI visibility. It brings together search performance, competitor research and observed AI answers, then explains what to change, why it matters and how to measure the result.
+A Claude skill for choosing which pages to improve first. It uses search data, competitor pages and observed AI answers to recommend up to three changes, draft the copy and record a baseline for measuring results.
 
-**[Download the skill ZIP](https://github.com/Reon-1/Search-Intelligence-AI-Visibility-Research-Skill/raw/refs/heads/master/search-intelligence-ai-visibility.zip)** · [User guide and troubleshooting](USER_GUIDE.md) · [Business profile template](business-profile.template.yaml)
+**[Download the Claude skill ZIP](https://github.com/Reon-1/Search-Intelligence-AI-Visibility-Research-Skill/raw/refs/heads/master/search-intelligence-ai-visibility.zip)** · [Setup](SETUP.md) · [User guide](docs/USER_GUIDE.md) · [What changed in 1.1.0](CHANGELOG.md)
+
+## See an example
+
+Cedar Lane Cycles already appears in local repair searches. Should the shop expand its repair page, answer battery questions or add information in Spanish? Follow the same decision through three reports built from one dataset. The shop and all its data are fictional.
+
+| Sample report | What to look for |
+| --- | --- |
+| [Manager recommendations (PDF)](examples/workspace/clients/Cedar_Lane_Cycles/deliverables/2026-12-24_full/Cedar_Lane_Cycles_Manager_Recommendations.pdf) | Which changes to approve first and why |
+| [Content and implementation (Word)](examples/workspace/clients/Cedar_Lane_Cycles/deliverables/2026-12-24_full/Cedar_Lane_Cycles_Content_and_Implementation.docx) | Draft copy and instructions for the site editor |
+| [Research and tracking (Excel)](examples/workspace/clients/Cedar_Lane_Cycles/deliverables/2026-12-24_full/Cedar_Lane_Cycles_Research_and_Tracking.xlsx) | Queries, competing pages, AI citations, data gaps and costs |
+
+The skill labels measured results, third-party estimates and individual observations separately. An untested AI answer stays **Not tested**. A single observation cannot predict future citations.
 
 ## Install
 
-### Claude app
+**Claude app** — Download the skill ZIP linked above. Upload it as-is in Claude’s Skills settings, enable it and start a new chat. Reports require code execution. GitHub’s **Code → Download ZIP** contains the entire source repository.
 
-1. Download the skill ZIP above. Use that file instead of GitHub’s **Code → Download ZIP**, which includes the whole repository.
-2. Open **Skills** in Claude’s settings or customization menu, upload the ZIP without extracting it and enable the skill.
-3. Start a new chat. The reporting scripts need code execution enabled.
-
-### Claude Code
-
-From the folder containing the downloaded ZIP, run the following commands with Python 3.9 or later. Activate your preferred Python environment first.
+**Claude Code** — With Python 3.10 or later and a virtual environment active, run these commands from your downloads folder on macOS or Linux.
 
 ```bash
+mkdir -p ~/.claude/skills
 unzip search-intelligence-ai-visibility.zip -d ~/.claude/skills/
-python3 -m pip install -r ~/.claude/skills/search-intelligence-ai-visibility/scripts/requirements.txt
-python3 ~/.claude/skills/search-intelligence-ai-visibility/scripts/selftest.py
+cd ~/.claude/skills/search-intelligence-ai-visibility
+python3 -m pip install -r scripts/requirements.txt
+python3 scripts/selftest.py
 ```
 
-Start a new Claude Code session. For a project-only installation, run the commands from the project root and replace `~/.claude/skills/` with `.claude/skills/` throughout.
+Look for `ALL TESTS PASSED`, then start Claude Code in the same Python environment. The test runs offline with sample data. See [setup](SETUP.md) for upgrades, Windows and optional connections.
 
-## Try it with sample data
+## Run your first project
 
-In either app, ask Claude to run the built-in test.
+> Research [business name] at [website]. We serve [market] and want more [bookings, leads or sales]. Use public sources and the files I provide. Spend $0. Ask about any missing business constraints before you start.
 
-> Run the self-test of the search-intelligence-ai-visibility skill and show me the sample manager PDF.
-
-The test uses [Cedar Lane Cycles](search-intelligence-ai-visibility/assets/example/), a fictional bike shop. It exercises all five modes offline, including checks for inconsistent data. Look for `ALL TESTS PASSED`.
-
-## Run your first client project
-
-> Use the search intelligence skill to run full research for [business name] at [website]. Our main market is [country] and our goal is [goal]. Ask me for any missing details before starting.
-
-Share business constraints up front, such as a policy against publishing prices. You can attach exports or connect Google Search Console, Bing or Ubersuggest. These sources are optional. The skill marks untested AI answers as **Not tested** and explains gaps in the evidence.
-
-| Full research output | What to use it for |
-| --- | --- |
-| Manager summary (PDF) | Compare the three recommendations and decide what to approve. |
-| Research workbook (XLSX) | Check keywords, trends, competitors, AI answers and baseline metrics. |
-| Content and implementation guide (DOCX) | Review page copy, share instructions with developers and check the finished work. |
-
-Keep the client folder private and save it between sessions. It contains the profile, datasets and versioned reports needed for follow-up work. If your session doesn’t retain files, download the folder and attach it next time.
-
-## Follow up
+You can start with public pages and exports. Search Console, Bing Webmaster Tools and GA4 can add first-party measurements. Connected tools such as Ubersuggest and optional DataForSEO requests can supply estimates. See the [provider guide](references/providers/README.md) for coverage.
 
 | Mode | Example request |
 | --- | --- |
-| Refresh | “Refresh the last 28 days for [client] and flag what changed.” |
-| Content | “Draft the page for opportunity O2 for [client]. [Reviewer] approved the opportunity.” |
-| Verify | “Check which recommended changes are live on [client’s website].” |
-| Review | “Run a 30-day performance review for [client]. O2 went live on [date].” |
+| Full | “Which three pages should we work on first?” |
+| Refresh | “Update the research with the latest 28 days of data.” |
+| Content | “Draft the page for approved opportunity O2.” |
+| Verify | “Check which approved changes are live.” |
+| Review | “Compare performance 30 days after publication with our baseline.” |
 
-The skill prepares research and drafts for human approval. It won’t publish changes, edit a live site or contact anyone. Extra spending defaults to zero. Rankings, traffic and AI citations are never guaranteed.
+Keep each client’s workspace for follow-up runs. The skill prepares drafts for human approval. It does not edit websites, publish content or contact customers.
 
-See [SKILL.md](search-intelligence-ai-visibility/SKILL.md) for the workflow and [quality checks](search-intelligence-ai-visibility/references/quality-control.md) for the release criteria.
+## Privacy and costs
+
+- Keep real client folders, reports, exports and backups outside this repository. Use the [profile template](assets/business-profile.template.yaml) to record business constraints.
+- Leave `.env.example` blank. Follow [credential setup](SETUP.md) locally. Never paste keys into chats, issues or pull requests.
+- Paid DataForSEO calls default to off. They require spending limits and approval for a specific plan. Other connectors may have their own billing. Read the [cost controls](references/costs.md) and [security notes](SECURITY.md) before connecting accounts.
+
+## Contributing
+
+Clone the repository and run the offline checks from its root with Python 3.10 or later. LibreOffice is optional for workbook formula checks.
+
+```bash
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install -r scripts/requirements.txt
+python3 tests/run_all.py
+python3 scripts/package.py skill --out dist
+```
+
+Start with [SKILL.md](SKILL.md) for the workflow and [quality control](references/quality-control.md) for report checks. Include a reproducible example and a test for behavior changes. Use fictional data only. When changing packaged files, refresh the download with `cp dist/search-intelligence-ai-visibility.zip .` and include it in your pull request.
+
+## License
+
+[MIT](LICENSE) © 2026 [Reon-1](https://github.com/Reon-1) and [Aynavor LLC](https://aynavor.com/). See [licensing notes](LICENSING.md) for dependencies and provider data. This project is independent of the named providers.
