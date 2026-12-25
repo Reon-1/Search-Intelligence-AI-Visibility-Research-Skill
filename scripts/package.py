@@ -15,7 +15,7 @@ ROOT = cr.SKILL
 NAME = "search-intelligence-ai-visibility"
 SKILL_FILES = ["SKILL.md", "LICENSE", "README.md", "SETUP.md", "SECURITY.md", "CHANGELOG.md", "VERSION", ".env.example", "assets/*.yaml", "assets/*.md", "assets/example/*.yaml", "assets/example/*.json", "assets/example/*.csv", "docs/USER_GUIDE.md", "references/*.md", "references/providers/*.md",
                "scripts/*.py", "scripts/requirements*.txt", "scripts/providers/*.py", "scripts/providers/pricing/*.json", "scripts/fixtures/*.json"]
-SOURCE_FILES = SKILL_FILES + ["AGENTS.md", NAME + ".zip", ".gitignore", ".gitattributes", "LICENSING.md", "docs/RELEASE_CHECKLIST.md", "tests/*.py", "examples/workspace/README.md", *[f"examples/workspace/clients/Cedar_Lane_Cycles/{x}" for x in ("profile.yaml", "state.json", "runs/**", "deliverables/**")], ".github/workflows/tests.yml"]
+SOURCE_FILES = SKILL_FILES + ["docs/images/cedar-lane-recommendations.png", "AGENTS.md", NAME + ".zip", ".gitignore", ".gitattributes", "LICENSING.md", "docs/RELEASE_CHECKLIST.md", "tests/*.py", "examples/workspace/README.md", *[f"examples/workspace/clients/Cedar_Lane_Cycles/{x}" for x in ("profile.yaml", "state.json", "runs/**", "deliverables/**")], ".github/workflows/tests.yml"]
 CLIENT_FILES = ["profile.yaml", "state.json", "state.backup-*.json", "usage.jsonl", "cache/**", "runs/**", "deliverables/**", "inputs/**"]
 
 
