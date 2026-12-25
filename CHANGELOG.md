@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.2.0
+
+Easier to install and start. Client folders, reports and commands from 1.1 work without changes.
+
+**Added**
+- `scripts/start.py`: one command that checks the computer, installs what is missing, finds or creates the client, lists what is still needed in one message and creates the run
+- A private Python folder for the skill, made only when the system Python refuses packages
+- `package.py all`: builds the skill ZIP and the source ZIP together
+- `AGENTS.md`: how coding agents should change and release this project
+
+**Changed**
+- Shorter setup and user guides. Optional accounts moved out of the way of a first start
+- README links also work from an installed copy
+
+**Fixed**
+- The live page checker no longer follows a redirect to another website
+- Links with and without `www` count as the same site when checking internal links
+
 ## 1.1.0
 
 Adds optional data providers, spending limits and a public package. Everything from 1.0 still works, and its self-test passes unchanged.

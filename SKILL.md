@@ -24,20 +24,18 @@ Work out what a business should do next to grow from search and AI answers, prov
 
 ## Start
 
-1. Check the tools once per machine: `pip install -r <skill>/scripts/requirements.txt` if an import fails.
-2. Find or create the client folder. A profile already on disk is the memory of that client, so use it and don't ask the same questions again.
-   ```
-   python3 <skill>/scripts/workspace.py status <client_dir>
-   python3 <skill>/scripts/workspace.py init <workspace_root> "<Client name>"
-   ```
-3. See what this session can use. No provider is required, and no connection is assumed from last time.
-   ```
-   python3 <skill>/scripts/connect.py menu --client <client_dir> --connected gsc,ubersuggest
-   ```
-   Name in `--connected` only the tools you can really see now. If it prints SAVED CHOICE, go on without asking. Otherwise show the person choices A to E in plain words, then save the answer with `connect.py choose <letter> --client <client_dir>`.
-4. New client: fill `profile.yaml` from what the person said and from the live site. Then ask only for what is missing, in one message, using `assets/onboarding-questions.md`.
-5. Run `workspace.py check <client_dir>` and fix what it reports.
-6. Pick the mode, create a run, and read that mode's file. Then save what was available for the workbook: `connect.py detect --client <client_dir> --run <run_dir> --connected ...`
+One command does the setup. Run it yourself, and run it again after each step: it finds what is already done and prints what comes NEXT.
+
+```
+python3 <skill>/scripts/start.py "<Client name>" --website <url> --root <folder that holds clients/> --connected gsc,ubersuggest --install
+```
+
+1. In `--connected`, name only the tools you can really see in this session. Leave it out if there are none. Known names: gsc, bing, ga4, gbp, ubersuggest, composio, mcp.
+2. If it prints USE THIS PYTHON, use that path instead of `python3` for every script.
+3. It lists what is STILL NEEDED. Read the website and fill `profile.yaml` first, so the person isn't asked what the site already says. Then ask for the rest in **one** short message, together with the data choice A to E. Recommend one, so that "yes" is enough of an answer. `assets/onboarding-questions.md` has the questions about limits and earlier work. For a returning client, use the saved profile and don't ask again.
+4. Run it again with `--sources <letter>` and `--mode <mode>`. It checks the profile, creates the run and names the file to read.
+
+If the person already gave enough to begin, begin. State what you assumed instead of asking about it, except for prices, regulated claims and spending. With no answer about data, use A.
 
 | The person wants | Mode | Read |
 |---|---|---|
@@ -46,10 +44,6 @@ Work out what a business should do next to grow from search and AI answers, prov
 | Copy for approved opportunities | `content` | `references/mode-content.md` |
 | To know if changes are live | `verify` | `references/mode-verify.md` |
 | Results after 14, 30, 60 or 90 days | `review` | `references/mode-review.md` |
-
-```
-python3 <skill>/scripts/workspace.py new-run <client_dir> <mode> [--from <run_id>]
-```
 
 If the mode is unclear, infer it from the request and what already exists, and say which one you chose.
 

@@ -1,76 +1,57 @@
 # Setup
 
-You need Python 3.10 or newer. LibreOffice is optional: it lets the skill recheck its workbook formulas.
+## Start in three steps
 
-Everything after step 1 is optional.
+**1. Install.**
 
-## 1. Install the skill
+- **Claude app:** upload `search-intelligence-ai-visibility.zip` in your Skills settings, under Customize or Settings. Don't unzip it. Turn it on. Code execution has to be on, and on a work account an owner may have to allow uploads.
+- **Claude Code on macOS or Linux:**
 
-### Claude Code
+  ```bash
+  mkdir -p ~/.claude/skills && unzip -o search-intelligence-ai-visibility.zip -d ~/.claude/skills/
+  ```
 
-Unzip `search-intelligence-ai-visibility.zip` into your skills folder:
+- **Claude Code on Windows:** in PowerShell:
 
-```bash
-mkdir -p ~/.claude/skills && unzip search-intelligence-ai-visibility.zip -d ~/.claude/skills/
-```
+  ```powershell
+  Expand-Archive -Force search-intelligence-ai-visibility.zip "$HOME\.claude\skills"
+  ```
 
-```bash
-pip install -r ~/.claude/skills/search-intelligence-ai-visibility/scripts/requirements.txt
-```
+**2. Start a new chat.**
 
-Start a new session. If you installed an earlier version, replace its folder. Your client folders are kept somewhere else and aren't affected.
+**3. Say what you want.**
 
-### Claude.ai (web or desktop)
+> Research [business name] at [website]. Use free sources and spend $0.
 
-1. Open your Skills settings, under Customize or Settings. Code execution may have to be on, and on a work account an owner may have to allow uploads.
-2. Upload `search-intelligence-ai-visibility.zip` without unzipping it, and turn it on.
-3. Connect Search Console, Ubersuggest or other tools in your connector settings, if you have them.
+That's all. Claude installs the Python packages it needs, reads the site and asks for the rest in one message. You need Python 3.10 or newer on your own computer; the Claude app has its own.
 
-A Claude.ai session can't read files on your computer, and may not reach outside services. **Don't upload a `.env` file or paste a key there.** Use connectors and exports. The skill leaves out what it can't reach. Download the client folder at the end and attach it next time.
-
-In a Claude Code cloud session, store the credentials in that environment's own settings.
-
-### Terminal
+**Check it any time.** Ask Claude: "Run the self-test of the search intelligence skill." It uses a made-up shop, costs nothing and ends with ALL TESTS PASSED. If you work in a terminal, this checks your computer and installs what is missing:
 
 ```bash
-unzip search-intelligence-ai-visibility.zip
+python3 ~/.claude/skills/search-intelligence-ai-visibility/scripts/start.py --install
 ```
 
-```bash
-cd search-intelligence-ai-visibility
-```
+**Keep the client folder.** It is how the skill remembers a client. In the Claude app, download it at the end and attach it next time.
 
-```bash
-python3 -m venv .venv && . .venv/bin/activate && pip install -r scripts/requirements.txt
-```
+# Optional: better data
 
-On Windows, use `.venv\Scripts\activate`.
-
-### Check it
-
-```bash
-python3 scripts/selftest.py
-```
-
-It should end with ALL TESTS PASSED. It uses a made-up shop and costs nothing.
-
-## 2. Choose your sources
-
-```bash
-python3 scripts/connect.py menu
-```
+Everything below can wait. Claude asks once where data should come from, and remembers it:
 
 | | Choice | What it means |
 |---|---|---|
-| A | Free | Public research and files you upload |
-| B | Connected accounts | Tools you connected in Claude |
+| A | Free | Public research and files you upload. Needs no setup |
+| B | Connected accounts | Search Console, Ubersuggest or other tools you connect in your Claude settings. No keys |
 | C | DataForSEO | Your own paid account |
 | D | Combine | Free and connected first, paid only for gaps |
 | E | Skip | Same as A for now |
 
-Your choice is remembered. Change it with `python3 scripts/connect.py choose D`.
+**The easiest upgrade is a Search Console export:** open Performance, filter by country, choose Export, and attach the file. That works with choice A. To switch later, say for example "Change the data source to B".
 
-## 3. Add credentials, only if you need them
+The commands below run from the skill's folder.
+
+## Your own keys
+
+Only for Claude Code or a terminal. In the Claude app, use connectors and exports instead: **don't upload a `.env` file or paste a key there.** In a Claude Code cloud session, store credentials in that environment's own settings.
 
 This makes an empty private file that only your account can read:
 
@@ -112,7 +93,7 @@ Create a key under Settings, API access, and set `BING_WEBMASTER_API_KEY`.
 
 Use a connector or an export. Google has to approve every project that wants direct access.
 
-## 4. DataForSEO, optional and paid
+## DataForSEO, paid
 
 1. Use your own account. Copy the API login and API password from its API Access page. The API password isn't your website password.
 2. In the DataForSEO dashboard, set a daily spending limit too. It protects you if anything else uses your account.
@@ -136,9 +117,11 @@ From then on Claude shows a plan with its highest cost, and waits. Nothing is se
 
 Want to try it first? With only your login and `DATAFORSEO_ENABLED=true`, a plan can run on their free test server with `--sandbox`. That data is made up and never reaches a report.
 
-## 5. Move an existing client folder
+## Update from an older version
 
-Folders from version 1.0 work as they are. This adds the new settings and changes nothing you released:
+Replace the skill with the new one: upload the new ZIP in the Claude app, or run the unzip command above again. Your client folders are kept somewhere else and aren't affected.
+
+Folders from version 1.0 work as they are. This optional step adds the new settings and changes nothing you released:
 
 ```bash
 python3 scripts/workspace.py migrate path/to/clients/Your_Client

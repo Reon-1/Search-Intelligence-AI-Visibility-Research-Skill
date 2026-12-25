@@ -2,6 +2,7 @@
 """Makes the ZIP files. Only files on the allowlist go in, everything is scanned first, and one hit stops it.
   package.py skill  --out DIR        installable skill for Claude
   package.py source --out DIR        everything for a public repository, with tests
+  package.py all    --out DIR        both, and refreshes the skill ZIP kept in the repository
   package.py client <client_dir> --out DIR     private backup of ONE client. Never publish it
 Options: --private-terms FILE (names that must not appear in a public package)"""
 import argparse, fnmatch, sys, zipfile
@@ -14,7 +15,7 @@ ROOT = cr.SKILL
 NAME = "search-intelligence-ai-visibility"
 SKILL_FILES = ["SKILL.md", "LICENSE", "README.md", "SETUP.md", "SECURITY.md", "CHANGELOG.md", "VERSION", ".env.example", "assets/*.yaml", "assets/*.md", "assets/example/*.yaml", "assets/example/*.json", "assets/example/*.csv", "docs/USER_GUIDE.md", "references/*.md", "references/providers/*.md",
                "scripts/*.py", "scripts/requirements*.txt", "scripts/providers/*.py", "scripts/providers/pricing/*.json", "scripts/fixtures/*.json"]
-SOURCE_FILES = SKILL_FILES + [".gitignore", ".gitattributes", "LICENSING.md", "docs/RELEASE_CHECKLIST.md", "tests/*.py", "examples/workspace/README.md", *[f"examples/workspace/clients/Cedar_Lane_Cycles/{x}" for x in ("profile.yaml", "state.json", "runs/**", "deliverables/**")], ".github/workflows/tests.yml"]
+SOURCE_FILES = SKILL_FILES + ["AGENTS.md", NAME + ".zip", ".gitignore", ".gitattributes", "LICENSING.md", "docs/RELEASE_CHECKLIST.md", "tests/*.py", "examples/workspace/README.md", *[f"examples/workspace/clients/Cedar_Lane_Cycles/{x}" for x in ("profile.yaml", "state.json", "runs/**", "deliverables/**")], ".github/workflows/tests.yml"]
 CLIENT_FILES = ["profile.yaml", "state.json", "state.backup-*.json", "usage.jsonl", "cache/**", "runs/**", "deliverables/**", "inputs/**"]
 
 
@@ -60,7 +61,7 @@ def write(root, files, prefix, out, terms=()):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("what", choices=["skill", "source", "client"]); ap.add_argument("client", nargs="?"); ap.add_argument("--out", required=True); ap.add_argument("--private-terms")
+    ap.add_argument("what", choices=["skill", "source", "all", "client"]); ap.add_argument("client", nargs="?"); ap.add_argument("--out", required=True); ap.add_argument("--private-terms")
     a = ap.parse_args(); out = Path(a.out).resolve()
     if a.what == "client":
         c = Path(a.client or die("name the client folder")).resolve()
@@ -70,11 +71,14 @@ def main():
         write(c, files, f"clients/{c.name}", out / f"PRIVATE_{c.name}_workspace_{dt.date.today():%Y-%m-%d}.zip")
         print("  PRIVATE: it holds this client's research. Don't publish it or send it to another client.")
     else:
-        files, left = pick(ROOT, SKILL_FILES if a.what == "skill" else SOURCE_FILES)
-        for need in ("SKILL.md", ".env.example", "scripts/requirements.txt"):
-            if need not in files: die(f"{need} is missing")
         if any(cr.parse_env(ROOT / ".env.example").get(k) for k in ("DATAFORSEO_LOGIN", "DATAFORSEO_PASSWORD", "BING_WEBMASTER_API_KEY", "GOOGLE_APPLICATION_CREDENTIALS")): die(".env.example must have empty credentials", 1)
-        write(ROOT, files, NAME, out / (f"{NAME}.zip" if a.what == "skill" else f"{NAME}-{version()}-source.zip"), read_terms(a.private_terms))
+        for what in (["skill", "source"] if a.what == "all" else [a.what]):
+            files, left = pick(ROOT, SKILL_FILES if what == "skill" else SOURCE_FILES)
+            for need in ("SKILL.md", ".env.example", "scripts/requirements.txt"):
+                if need not in files: die(f"{need} is missing")
+            f = out / (f"{NAME}.zip" if what == "skill" else f"{NAME}-{version()}-source.zip")
+            write(ROOT, files, NAME, f, read_terms(a.private_terms))
+            if a.what == "all" and what == "skill" and f != ROOT / f.name: (ROOT / f.name).write_bytes(f.read_bytes())
     left = [x for x in left if "__pycache__" not in x and not x.startswith(".git/")]
     if left: print("  Left out: " + ", ".join(left[:12]) + (f" and {len(left) - 12} more" if len(left) > 12 else ""))
 

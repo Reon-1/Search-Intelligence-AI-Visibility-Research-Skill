@@ -17,11 +17,7 @@
 **Make the packages**
 
 ```bash
-python3 scripts/package.py skill --out dist
+python3 scripts/package.py all --out dist
 ```
 
-```bash
-python3 scripts/package.py source --out dist
-```
-
-Refresh the tracked skill ZIP from dist and check the staged files. Don't publish the history of a folder that ever held client work. Turn on secret scanning and push protection in the repository settings.
+This builds the skill ZIP and the source ZIP, and refreshes the skill ZIP kept in the repository. Check the staged files. Don't publish the history of a folder that ever held client work. Turn on secret scanning and push protection in the repository settings.

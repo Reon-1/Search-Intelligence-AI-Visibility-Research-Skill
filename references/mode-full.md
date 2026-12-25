@@ -3,8 +3,8 @@
 The fifteen steps, in order. Save findings to `dataset.json` as you go, so an interrupted run can continue.
 
 1. **Understand the business.** Read the home page, main service or product pages, about, contact, sitemap and robots.txt. Note what it sells, to whom, where, and in which languages.
-2. **Load or create the profile.** Run `workspace.py check`. Write its restrictions down before you form any opinion about the site.
-3. **Find data sources.** See `data-sources.md` and `connect.py detect --run`. Record what is connected, what can be imported, and what isn't available.
+2. **Load or create the profile.** `start.py` does this and prints the restrictions. Write them down before you form any opinion about the site.
+3. **Find data sources.** See `data-sources.md`. `start.py` saved what was available in the run. Record what is connected, what can be imported, and what isn't available.
 4. **Get Search Console and Bing data.** Find the first and last date with data before choosing periods. Import with country and dates.
    Run `dataquality.py` and fix or note what it finds before you draw any conclusion.
 5. **Add estimates.** Demand and difficulty go in a separate series marked `estimate`. If a gap remains that a paid source could fill, and would change the decision, make a plan and ask. See `costs.md`.

@@ -33,6 +33,21 @@ def meta_desc(h):
     return ""
 
 
+def same_site(a, b):
+    """The same address, with or without www."""
+    n = lambda h: re.sub(r"^www\.", "", (h or "").lower())
+    return bool(a) and n(a) == n(b)
+
+
+class StayOnSite(urllib.request.HTTPRedirectHandler):
+    """Follows a redirect only within the client's own website, so a page can't send the checker anywhere else."""
+    def __init__(self, host): self.host = host
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        u = urllib.parse.urlparse(newurl)
+        if u.scheme not in ("http", "https") or u.port not in (None, 80, 443) or not same_site(u.hostname, self.host): raise DataError(f"the page redirects to another site: {u.hostname}")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("run"); ap.add_argument("--html-dir")
@@ -50,7 +65,7 @@ if __name__ == "__main__":
         if urllib.parse.urlparse(u).hostname != host or not u.startswith(("http://", "https://")):
             raise DataError(f"{u} is not on the client's website")
         time.sleep(1)
-        with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; read-only page check)"}), timeout=30) as r:
+        with urllib.request.build_opener(StayOnSite(host)).open(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; read-only page check)"}), timeout=30) as r:
             return r.read(5_000_000).decode(r.headers.get_content_charset() or "utf-8", "replace")
 
     out = []
@@ -81,7 +96,7 @@ if __name__ == "__main__":
             try:
                 s = get(l["page"])
                 hrefs = [urllib.parse.urlparse(urllib.parse.urljoin(site, x)) for x in re.findall(r"href=[\"']([^\"'#]+)", s or "", re.I)]
-                ok = any(x.hostname == host and x.path.rstrip("/") == urllib.parse.urlparse(c["url"]).path.rstrip("/") for x in hrefs)
+                ok = any(same_site(x.hostname, host) and x.path.rstrip("/") == urllib.parse.urlparse(c["url"]).path.rstrip("/") for x in hrefs)
                 add(f"link from {l['page']}", "UNVERIFIED" if s is None else "LIVE" if ok else "NOT LIVE")
             except (urllib.error.URLError, OSError, DataError) as e:
                 add(f"link from {l['page']}", "UNVERIFIED", str(e)[:120])

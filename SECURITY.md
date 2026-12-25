@@ -13,14 +13,13 @@
 | Credentials in output | Values are removed from every message, log and error. Programs end with one clean line instead of a full error trace |
 | Credentials in files | They are never written to a dataset, cache, plan, report or log. The login in provider replies is dropped |
 | Provider API credentials sent to the wrong place | HTTPS only, to named hosts only. Redirects are refused |
+| The live page checker sent somewhere else | It reads only the website in the dataset and follows redirects only within that site, with or without `www`. Check the address in the profile first |
 | Mixing clients | A login and password always come from the same place. A half-filled client file is refused instead of completed from another account. Data and stored results stay in the client's folder |
 | Unwanted spending | Off by default. Hard limits for a run and a month, checked together with the reservation under one lock. Approval belongs to one exact plan |
 | Secrets in a package | Packages hold only listed files, are scanned before and after packing, and one hit stops them |
 | Instructions hidden in web pages or data | Text from outside is treated as data. Provider replies are read field by field |
 
 ## What it can't protect
-
-- The public page checker accepts HTTP and HTTPS and follows redirects. Only verify trusted sites and datasets. For other sites, use saved HTML with `--html-dir`.
 
 - A credential that someone types into a chat
 - Spending from another computer, another program or a connector. Set a limit at the provider too
